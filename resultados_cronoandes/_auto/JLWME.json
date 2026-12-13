@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:46:28.247849+00:00",
-  "server_time": "2026-12-13T14:46:28.282964+00:00",
+  "actualizado_en": "2026-12-13T14:46:42.182791+00:00",
+  "server_time": "2026-12-13T14:46:42.234560+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -829,11 +829,50 @@
       "tiempos_vueltas": [
         235.573866
       ]
+    },
+    {
+      "participante_id": 395,
+      "rfid": "",
+      "dorsal": "5",
+      "nombre": "LEANA MANUELA ELERA CHUCTAYA",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:46:31.003140",
+      "tiempo_total_seg": 239.242869,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 239.242869,
+      "ultima_vuelta_timestamp": "2026-12-13T09:46:31.003140",
+      "uuid_salida": null,
+      "uuid_llegada": "3527cda9-7ad0-4609-b505-716759d7a749",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 239.242869,
+          "timestamp": "2026-12-13T09:46:31.003140",
+          "evento_crono_uuid": "3527cda9-7ad0-4609-b505-716759d7a749"
+        }
+      ],
+      "puesto_general": 22,
+      "puesto_categoria": 22,
+      "diferencia_general_seg": 105.259454,
+      "diferencia_categoria_seg": 105.259454,
+      "tiempos_vueltas": [
+        239.242869
+      ]
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:46:28.247835+00:00"
+  "auto_persistido_en": "2026-12-13T14:46:42.182778+00:00"
 }
