@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:45:00.522011+00:00",
-  "server_time": "2026-12-13T14:45:00.593788+00:00",
+  "actualizado_en": "2026-12-13T14:45:15.451665+00:00",
+  "server_time": "2026-12-13T14:45:15.520274+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -127,11 +127,50 @@
       "tiempos_vueltas": [
         142.023484
       ]
+    },
+    {
+      "participante_id": 448,
+      "rfid": "",
+      "dorsal": "58",
+      "nombre": "JR RAMZI LEONIDAS LIPA OROS",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:04.705924",
+      "tiempo_total_seg": 152.945653,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 152.945653,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:04.705924",
+      "uuid_salida": null,
+      "uuid_llegada": "a88549b4-21a2-4732-ba26-c0939e3ba8ab",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 152.945653,
+          "timestamp": "2026-12-13T09:45:04.705924",
+          "evento_crono_uuid": "a88549b4-21a2-4732-ba26-c0939e3ba8ab"
+        }
+      ],
+      "puesto_general": 4,
+      "puesto_categoria": 4,
+      "diferencia_general_seg": 18.962237999999985,
+      "diferencia_categoria_seg": 18.962237999999985,
+      "tiempos_vueltas": [
+        152.945653
+      ]
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:45:00.521996+00:00"
+  "auto_persistido_en": "2026-12-13T14:45:15.451651+00:00"
 }
