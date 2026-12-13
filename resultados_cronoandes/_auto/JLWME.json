@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:45:59.698736+00:00",
-  "server_time": "2026-12-13T14:45:59.748358+00:00",
+  "actualizado_en": "2026-12-13T14:46:14.222897+00:00",
+  "server_time": "2026-12-13T14:46:14.211070+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -634,11 +634,128 @@
       "tiempos_vueltas": [
         206.772757
       ]
+    },
+    {
+      "participante_id": 412,
+      "rfid": "",
+      "dorsal": "22",
+      "nombre": "LEANDRO ANGEL FERATA VASQUEZ",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:46:02.490846",
+      "tiempo_total_seg": 210.730575,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 210.730575,
+      "ultima_vuelta_timestamp": "2026-12-13T09:46:02.490846",
+      "uuid_salida": null,
+      "uuid_llegada": "e8af6911-d115-4f80-94af-bbddde8f552c",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 210.730575,
+          "timestamp": "2026-12-13T09:46:02.490846",
+          "evento_crono_uuid": "e8af6911-d115-4f80-94af-bbddde8f552c"
+        }
+      ],
+      "puesto_general": 17,
+      "puesto_categoria": 17,
+      "diferencia_general_seg": 76.74715999999998,
+      "diferencia_categoria_seg": 76.74715999999998,
+      "tiempos_vueltas": [
+        210.730575
+      ]
+    },
+    {
+      "participante_id": 460,
+      "rfid": "",
+      "dorsal": "70",
+      "nombre": "JOAQUIN RAUL CONDORI CONDE",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:46:07.471632",
+      "tiempo_total_seg": 215.711361,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 215.711361,
+      "ultima_vuelta_timestamp": "2026-12-13T09:46:07.471632",
+      "uuid_salida": null,
+      "uuid_llegada": "e454399b-969d-491d-8c9c-d664cb2f5e8a",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 215.711361,
+          "timestamp": "2026-12-13T09:46:07.471632",
+          "evento_crono_uuid": "e454399b-969d-491d-8c9c-d664cb2f5e8a"
+        }
+      ],
+      "puesto_general": 18,
+      "puesto_categoria": 18,
+      "diferencia_general_seg": 81.727946,
+      "diferencia_categoria_seg": 81.727946,
+      "tiempos_vueltas": [
+        215.711361
+      ]
+    },
+    {
+      "participante_id": 419,
+      "rfid": "",
+      "dorsal": "29",
+      "nombre": "MILER SALVADOR CARDENAS ARREDONDO",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:46:13.028082",
+      "tiempo_total_seg": 221.267811,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 221.267811,
+      "ultima_vuelta_timestamp": "2026-12-13T09:46:13.028082",
+      "uuid_salida": null,
+      "uuid_llegada": "182e9551-0289-4849-a3e9-54b3448e9527",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 221.267811,
+          "timestamp": "2026-12-13T09:46:13.028082",
+          "evento_crono_uuid": "182e9551-0289-4849-a3e9-54b3448e9527"
+        }
+      ],
+      "puesto_general": 19,
+      "puesto_categoria": 19,
+      "diferencia_general_seg": 87.28439599999999,
+      "diferencia_categoria_seg": 87.28439599999999,
+      "tiempos_vueltas": [
+        221.267811
+      ]
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:45:59.698722+00:00"
+  "auto_persistido_en": "2026-12-13T14:46:14.222882+00:00"
 }
