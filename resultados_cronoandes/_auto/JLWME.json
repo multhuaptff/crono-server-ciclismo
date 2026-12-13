@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:46:42.182791+00:00",
-  "server_time": "2026-12-13T14:46:42.234560+00:00",
+  "actualizado_en": "2026-12-13T14:46:56.152720+00:00",
+  "server_time": "2026-12-13T14:46:56.204466+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -868,11 +868,89 @@
       "tiempos_vueltas": [
         239.242869
       ]
+    },
+    {
+      "participante_id": 464,
+      "rfid": "",
+      "dorsal": "74",
+      "nombre": "IAN ADRIANO USCA ESPINOZA",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:46:44.313143",
+      "tiempo_total_seg": 252.552872,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 252.552872,
+      "ultima_vuelta_timestamp": "2026-12-13T09:46:44.313143",
+      "uuid_salida": null,
+      "uuid_llegada": "0d343bba-8116-46f5-9b2c-a191b6effd49",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 252.552872,
+          "timestamp": "2026-12-13T09:46:44.313143",
+          "evento_crono_uuid": "0d343bba-8116-46f5-9b2c-a191b6effd49"
+        }
+      ],
+      "puesto_general": 23,
+      "puesto_categoria": 23,
+      "diferencia_general_seg": 118.569457,
+      "diferencia_categoria_seg": 118.569457,
+      "tiempos_vueltas": [
+        252.552872
+      ]
+    },
+    {
+      "participante_id": 497,
+      "rfid": "",
+      "dorsal": "107",
+      "nombre": "ALANA PEZO CAILLAUX",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "MEMORABLE SACRED EXPERIENCE",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:46:45.735662",
+      "tiempo_total_seg": 253.975391,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 253.975391,
+      "ultima_vuelta_timestamp": "2026-12-13T09:46:45.735662",
+      "uuid_salida": null,
+      "uuid_llegada": "fa39ce68-b1dc-4277-a64b-c4e0e1be2cc6",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 253.975391,
+          "timestamp": "2026-12-13T09:46:45.735662",
+          "evento_crono_uuid": "fa39ce68-b1dc-4277-a64b-c4e0e1be2cc6"
+        }
+      ],
+      "puesto_general": 24,
+      "puesto_categoria": 24,
+      "diferencia_general_seg": 119.991976,
+      "diferencia_categoria_seg": 119.991976,
+      "tiempos_vueltas": [
+        253.975391
+      ]
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:46:42.182778+00:00"
+  "auto_persistido_en": "2026-12-13T14:46:56.152705+00:00"
 }
