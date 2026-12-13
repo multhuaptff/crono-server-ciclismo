@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:46:14.222897+00:00",
-  "server_time": "2026-12-13T14:46:14.211070+00:00",
+  "actualizado_en": "2026-12-13T14:46:28.247849+00:00",
+  "server_time": "2026-12-13T14:46:28.282964+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -751,11 +751,89 @@
       "tiempos_vueltas": [
         221.267811
       ]
+    },
+    {
+      "participante_id": 411,
+      "rfid": "",
+      "dorsal": "21",
+      "nombre": "DANNY BENJAMIN QUISPE QUISPE",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "BICUSCO",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:46:20.667743",
+      "tiempo_total_seg": 228.907472,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 228.907472,
+      "ultima_vuelta_timestamp": "2026-12-13T09:46:20.667743",
+      "uuid_salida": null,
+      "uuid_llegada": "1b2e280a-1749-4329-80ed-53168276dbe3",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 228.907472,
+          "timestamp": "2026-12-13T09:46:20.667743",
+          "evento_crono_uuid": "1b2e280a-1749-4329-80ed-53168276dbe3"
+        }
+      ],
+      "puesto_general": 20,
+      "puesto_categoria": 20,
+      "diferencia_general_seg": 94.924057,
+      "diferencia_categoria_seg": 94.924057,
+      "tiempos_vueltas": [
+        228.907472
+      ]
+    },
+    {
+      "participante_id": 438,
+      "rfid": "",
+      "dorsal": "48",
+      "nombre": "GOYO DHILAN ZUNIGA LEON",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:46:27.334137",
+      "tiempo_total_seg": 235.573866,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 235.573866,
+      "ultima_vuelta_timestamp": "2026-12-13T09:46:27.334137",
+      "uuid_salida": null,
+      "uuid_llegada": "b0837def-ea89-4a10-ac5f-4aec373488fe",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 235.573866,
+          "timestamp": "2026-12-13T09:46:27.334137",
+          "evento_crono_uuid": "b0837def-ea89-4a10-ac5f-4aec373488fe"
+        }
+      ],
+      "puesto_general": 21,
+      "puesto_categoria": 21,
+      "diferencia_general_seg": 101.590451,
+      "diferencia_categoria_seg": 101.590451,
+      "tiempos_vueltas": [
+        235.573866
+      ]
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:46:14.222882+00:00"
+  "auto_persistido_en": "2026-12-13T14:46:28.247835+00:00"
 }
