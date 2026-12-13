@@ -7,13 +7,53 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:32:27.681952+00:00",
-  "server_time": "2026-12-13T14:32:27.833822+00:00",
+  "actualizado_en": "2026-12-13T14:44:45.962518+00:00",
+  "server_time": "2026-12-13T14:44:46.003466+00:00",
   "vueltas_por_categoria": {},
-  "resultados": [],
+  "resultados": [
+    {
+      "participante_id": 500,
+      "rfid": "",
+      "dorsal": "110",
+      "nombre": "EMMA CUELLAR BELTRAN",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:44:45.743686",
+      "tiempo_total_seg": 133.983415,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 133.983415,
+      "ultima_vuelta_timestamp": "2026-12-13T09:44:45.743686",
+      "uuid_salida": null,
+      "uuid_llegada": "08dd759b-e923-49a7-aca1-7157c02c22c9",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 133.983415,
+          "timestamp": "2026-12-13T09:44:45.743686",
+          "evento_crono_uuid": "08dd759b-e923-49a7-aca1-7157c02c22c9"
+        }
+      ],
+      "puesto_general": 1,
+      "puesto_categoria": 1,
+      "diferencia_general_seg": 0.0,
+      "diferencia_categoria_seg": 0.0,
+      "tiempos_vueltas": [
+        133.983415
+      ]
+    }
+  ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:32:27.681938+00:00"
+  "auto_persistido_en": "2026-12-13T14:44:45.962501+00:00"
 }
