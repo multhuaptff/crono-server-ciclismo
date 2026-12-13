@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:45:45.097288+00:00",
-  "server_time": "2026-12-13T14:45:45.159453+00:00",
+  "actualizado_en": "2026-12-13T14:45:59.698736+00:00",
+  "server_time": "2026-12-13T14:45:59.748358+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -400,11 +400,245 @@
       "tiempos_vueltas": [
         189.751731
       ]
+    },
+    {
+      "participante_id": 408,
+      "rfid": "",
+      "dorsal": "18",
+      "nombre": "KILIAN MATEO QUISPILLO NINAHUILLCA",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:47.686438",
+      "tiempo_total_seg": 195.926167,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 195.926167,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:47.686438",
+      "uuid_salida": null,
+      "uuid_llegada": "59bad558-62b4-4125-bddc-89d5525f1e1e",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 195.926167,
+          "timestamp": "2026-12-13T09:45:47.686438",
+          "evento_crono_uuid": "59bad558-62b4-4125-bddc-89d5525f1e1e"
+        }
+      ],
+      "puesto_general": 11,
+      "puesto_categoria": 11,
+      "diferencia_general_seg": 61.942751999999984,
+      "diferencia_categoria_seg": 61.942751999999984,
+      "tiempos_vueltas": [
+        195.926167
+      ]
+    },
+    {
+      "participante_id": 496,
+      "rfid": "",
+      "dorsal": "106",
+      "nombre": "OSCAR ISAAC QUINTANA MAQQUERA",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:50.706400",
+      "tiempo_total_seg": 198.946129,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 198.946129,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:50.706400",
+      "uuid_salida": null,
+      "uuid_llegada": "799132cf-adaa-4992-9ef0-15d42a768c59",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 198.946129,
+          "timestamp": "2026-12-13T09:45:50.706400",
+          "evento_crono_uuid": "799132cf-adaa-4992-9ef0-15d42a768c59"
+        }
+      ],
+      "puesto_general": 12,
+      "puesto_categoria": 12,
+      "diferencia_general_seg": 64.962714,
+      "diferencia_categoria_seg": 64.962714,
+      "tiempos_vueltas": [
+        198.946129
+      ]
+    },
+    {
+      "participante_id": 392,
+      "rfid": "",
+      "dorsal": "2",
+      "nombre": "DERICK SLIM GOMEZ RIMACHI",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "CORI",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:52.543271",
+      "tiempo_total_seg": 200.783,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 200.783,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:52.543271",
+      "uuid_salida": null,
+      "uuid_llegada": "43590371-3777-4cd3-bddd-2a9f9ccf43f5",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 200.783,
+          "timestamp": "2026-12-13T09:45:52.543271",
+          "evento_crono_uuid": "43590371-3777-4cd3-bddd-2a9f9ccf43f5"
+        }
+      ],
+      "puesto_general": 13,
+      "puesto_categoria": 13,
+      "diferencia_general_seg": 66.79958499999998,
+      "diferencia_categoria_seg": 66.79958499999998,
+      "tiempos_vueltas": [
+        200.783
+      ]
+    },
+    {
+      "participante_id": 441,
+      "rfid": "",
+      "dorsal": "51",
+      "nombre": "GERAINT E. CHOQUEHUANCA MELENDEZ",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:55.149504",
+      "tiempo_total_seg": 203.389233,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 203.389233,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:55.149504",
+      "uuid_salida": null,
+      "uuid_llegada": "8e4056a6-c8f7-4e33-934e-f340a4f422d0",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 203.389233,
+          "timestamp": "2026-12-13T09:45:55.149504",
+          "evento_crono_uuid": "8e4056a6-c8f7-4e33-934e-f340a4f422d0"
+        }
+      ],
+      "puesto_general": 14,
+      "puesto_categoria": 14,
+      "diferencia_general_seg": 69.40581799999998,
+      "diferencia_categoria_seg": 69.40581799999998,
+      "tiempos_vueltas": [
+        203.389233
+      ]
+    },
+    {
+      "participante_id": 453,
+      "rfid": "",
+      "dorsal": "63",
+      "nombre": "SANTIAGO GABRIEL USCA CUELLAR",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:56.353602",
+      "tiempo_total_seg": 204.593331,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 204.593331,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:56.353602",
+      "uuid_salida": null,
+      "uuid_llegada": "b3c66775-c2c5-4156-861f-a0d9c4231122",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 204.593331,
+          "timestamp": "2026-12-13T09:45:56.353602",
+          "evento_crono_uuid": "b3c66775-c2c5-4156-861f-a0d9c4231122"
+        }
+      ],
+      "puesto_general": 15,
+      "puesto_categoria": 15,
+      "diferencia_general_seg": 70.609916,
+      "diferencia_categoria_seg": 70.609916,
+      "tiempos_vueltas": [
+        204.593331
+      ]
+    },
+    {
+      "participante_id": 417,
+      "rfid": "",
+      "dorsal": "27",
+      "nombre": "LIAN ALEJANDRO  HUAMAN HUAMAN",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "URUBAMBA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:58.533028",
+      "tiempo_total_seg": 206.772757,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 206.772757,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:58.533028",
+      "uuid_salida": null,
+      "uuid_llegada": "c022ef5f-9ec3-4787-9950-238e734e2b94",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 206.772757,
+          "timestamp": "2026-12-13T09:45:58.533028",
+          "evento_crono_uuid": "c022ef5f-9ec3-4787-9950-238e734e2b94"
+        }
+      ],
+      "puesto_general": 16,
+      "puesto_categoria": 16,
+      "diferencia_general_seg": 72.789342,
+      "diferencia_categoria_seg": 72.789342,
+      "tiempos_vueltas": [
+        206.772757
+      ]
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:45:45.097274+00:00"
+  "auto_persistido_en": "2026-12-13T14:45:59.698722+00:00"
 }
