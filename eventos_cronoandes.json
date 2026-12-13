@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado_en": "2026-11-17T16:30:08.566148+00:00",
+  "actualizado_en": "2026-12-13T14:32:25.075548+00:00",
   "eventos": {
     "estampida-2029": {
       "event_code": "PE7UK",
@@ -169,6 +169,18 @@
       "server_url": "https://condiment-hefty-celery.ngrok-free.dev",
       "creado_en": "2026-11-16T23:29:35.118029+00:00",
       "actualizado_en": "2026-11-17T16:30:08.124456+00:00"
+    },
+    "competencia-ni-os-13-dic": {
+      "event_code": "JLWME",
+      "nombre": "COMPETENCIA NIÑOS 13 DIC",
+      "slug": "competencia-ni-os-13-dic",
+      "etapa_id": 13,
+      "etapa": 13,
+      "modalidad": "xco",
+      "estado": "en_vivo",
+      "server_url": "https://condiment-hefty-celery.ngrok-free.dev",
+      "creado_en": "2026-12-13T14:32:24.764767+00:00",
+      "actualizado_en": "2026-12-13T14:32:24.766959+00:00"
     }
   }
 }
