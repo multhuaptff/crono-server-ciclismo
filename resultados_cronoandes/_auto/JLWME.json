@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:45:30.522515+00:00",
-  "server_time": "2026-12-13T14:45:30.563338+00:00",
+  "actualizado_en": "2026-12-13T14:45:45.097288+00:00",
+  "server_time": "2026-12-13T14:45:45.159453+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -244,11 +244,167 @@
       "tiempos_vueltas": [
         167.013551
       ]
+    },
+    {
+      "participante_id": 478,
+      "rfid": "",
+      "dorsal": "88",
+      "nombre": "NICOLAS FRANCISCO CHURATA ACHAHUANCO",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:32.375441",
+      "tiempo_total_seg": 180.61517,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 180.61517,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:32.375441",
+      "uuid_salida": null,
+      "uuid_llegada": "7fc25206-ff6b-4acb-b0ec-2a4f488457d2",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 180.61517,
+          "timestamp": "2026-12-13T09:45:32.375441",
+          "evento_crono_uuid": "7fc25206-ff6b-4acb-b0ec-2a4f488457d2"
+        }
+      ],
+      "puesto_general": 7,
+      "puesto_categoria": 7,
+      "diferencia_general_seg": 46.631755,
+      "diferencia_categoria_seg": 46.631755,
+      "tiempos_vueltas": [
+        180.61517
+      ]
+    },
+    {
+      "participante_id": 397,
+      "rfid": "",
+      "dorsal": "7",
+      "nombre": "PAUL MATTHEO GUDIEL CONDOR",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:33.394267",
+      "tiempo_total_seg": 181.633996,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 181.633996,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:33.394267",
+      "uuid_salida": null,
+      "uuid_llegada": "cc6f6f51-da8d-4e80-aef0-990ea90e7433",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 181.633996,
+          "timestamp": "2026-12-13T09:45:33.394267",
+          "evento_crono_uuid": "cc6f6f51-da8d-4e80-aef0-990ea90e7433"
+        }
+      ],
+      "puesto_general": 8,
+      "puesto_categoria": 8,
+      "diferencia_general_seg": 47.65058099999999,
+      "diferencia_categoria_seg": 47.65058099999999,
+      "tiempos_vueltas": [
+        181.633996
+      ]
+    },
+    {
+      "participante_id": 445,
+      "rfid": "",
+      "dorsal": "55",
+      "nombre": "REMI REXYAN BUSTINZA SACA",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:36.619605",
+      "tiempo_total_seg": 184.859334,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 184.859334,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:36.619605",
+      "uuid_salida": null,
+      "uuid_llegada": "fff56ffd-bb60-44ad-bda8-0cdd8d95926a",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 184.859334,
+          "timestamp": "2026-12-13T09:45:36.619605",
+          "evento_crono_uuid": "fff56ffd-bb60-44ad-bda8-0cdd8d95926a"
+        }
+      ],
+      "puesto_general": 9,
+      "puesto_categoria": 9,
+      "diferencia_general_seg": 50.87591899999998,
+      "diferencia_categoria_seg": 50.87591899999998,
+      "tiempos_vueltas": [
+        184.859334
+      ]
+    },
+    {
+      "participante_id": 499,
+      "rfid": "",
+      "dorsal": "109",
+      "nombre": "DAREN ADRIAN MOLINA GUZMAN",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:41.512002",
+      "tiempo_total_seg": 189.751731,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 189.751731,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:41.512002",
+      "uuid_salida": null,
+      "uuid_llegada": "4e9b372c-1d80-497d-a60f-f7e1c9cf6140",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 189.751731,
+          "timestamp": "2026-12-13T09:45:41.512002",
+          "evento_crono_uuid": "4e9b372c-1d80-497d-a60f-f7e1c9cf6140"
+        }
+      ],
+      "puesto_general": 10,
+      "puesto_categoria": 10,
+      "diferencia_general_seg": 55.768316,
+      "diferencia_categoria_seg": 55.768316,
+      "tiempos_vueltas": [
+        189.751731
+      ]
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:45:30.522502+00:00"
+  "auto_persistido_en": "2026-12-13T14:45:45.097274+00:00"
 }
