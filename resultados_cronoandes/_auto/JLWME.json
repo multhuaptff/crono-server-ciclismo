@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:45:15.451665+00:00",
-  "server_time": "2026-12-13T14:45:15.520274+00:00",
+  "actualizado_en": "2026-12-13T14:45:30.522515+00:00",
+  "server_time": "2026-12-13T14:45:30.563338+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -166,11 +166,89 @@
       "tiempos_vueltas": [
         152.945653
       ]
+    },
+    {
+      "participante_id": 452,
+      "rfid": "",
+      "dorsal": "62",
+      "nombre": "VIKRAM ANTON VARGAS ALZAMORA",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:16.563944",
+      "tiempo_total_seg": 164.803673,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 164.803673,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:16.563944",
+      "uuid_salida": null,
+      "uuid_llegada": "9a7a5e1b-c174-41c2-9f95-8c17b0956e11",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 164.803673,
+          "timestamp": "2026-12-13T09:45:16.563944",
+          "evento_crono_uuid": "9a7a5e1b-c174-41c2-9f95-8c17b0956e11"
+        }
+      ],
+      "puesto_general": 5,
+      "puesto_categoria": 5,
+      "diferencia_general_seg": 30.820257999999995,
+      "diferencia_categoria_seg": 30.820257999999995,
+      "tiempos_vueltas": [
+        164.803673
+      ]
+    },
+    {
+      "participante_id": 428,
+      "rfid": "",
+      "dorsal": "38",
+      "nombre": "LIAM ALEJANDRO ZAMATA RIVERA",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:45:18.773822",
+      "tiempo_total_seg": 167.013551,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 167.013551,
+      "ultima_vuelta_timestamp": "2026-12-13T09:45:18.773822",
+      "uuid_salida": null,
+      "uuid_llegada": "98e8d8d4-3eec-4e5b-83f2-8618d9041691",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 167.013551,
+          "timestamp": "2026-12-13T09:45:18.773822",
+          "evento_crono_uuid": "98e8d8d4-3eec-4e5b-83f2-8618d9041691"
+        }
+      ],
+      "puesto_general": 6,
+      "puesto_categoria": 6,
+      "diferencia_general_seg": 33.030136,
+      "diferencia_categoria_seg": 33.030136,
+      "tiempos_vueltas": [
+        167.013551
+      ]
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:45:15.451651+00:00"
+  "auto_persistido_en": "2026-12-13T14:45:30.522502+00:00"
 }
