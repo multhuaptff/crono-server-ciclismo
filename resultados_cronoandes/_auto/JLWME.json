@@ -1,0 +1,19 @@
+{
+  "status": "auto_persisted",
+  "event_code": "JLWME",
+  "evento_id": 10,
+  "etapa_id": 13,
+  "modalidad": "xco",
+  "resultado_scope": "evento_individual",
+  "etapas_totales": 1,
+  "estado_evento": "en_vivo",
+  "actualizado_en": "2026-12-13T14:32:27.681952+00:00",
+  "server_time": "2026-12-13T14:32:27.833822+00:00",
+  "vueltas_por_categoria": {},
+  "resultados": [],
+  "destino_publicacion": "resultados_evento",
+  "multi_stage": false,
+  "publicacion_activa": false,
+  "tipo_publicacion": "automatico",
+  "auto_persistido_en": "2026-12-13T14:32:27.681938+00:00"
+}
