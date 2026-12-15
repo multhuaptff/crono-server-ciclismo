@@ -7,13 +7,60 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-15T23:03:37.072325+00:00",
-  "server_time": "2026-12-15T23:03:38.084828+00:00",
+  "actualizado_en": "2026-12-15T23:37:44.211245+00:00",
+  "server_time": "2026-12-15T23:37:45.223053+00:00",
   "vueltas_por_categoria": {},
-  "resultados": [],
+  "resultados": [
+    {
+      "participante_id": 512,
+      "rfid": "",
+      "dorsal": "26",
+      "nombre": "ELIZABETH LOPE",
+      "categoria": "DAMAS OPEN",
+      "club": "ACOMAYO, CUSCO",
+      "estado": "Pendiente",
+      "salida": null,
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 3,
+      "ultima_vuelta_seg": 1307.352567,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": null,
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 26.820715,
+          "timestamp": null,
+          "evento_crono_uuid": "01732886-33af-4c09-b048-8ab60e8d9e0a"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 1307.352567,
+          "timestamp": null,
+          "evento_crono_uuid": "c714093f-2ce3-42a5-813a-9b0deb7ef04f"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        26.820715,
+        1307.352567
+      ]
+    }
+  ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-15T23:03:37.072313+00:00"
+  "auto_persistido_en": "2026-12-15T23:37:44.211233+00:00"
 }
