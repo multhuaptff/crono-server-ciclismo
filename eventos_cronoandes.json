@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado_en": "2026-12-15T23:01:43.472401+00:00",
+  "actualizado_en": "2026-12-15T23:03:34.863359+00:00",
   "eventos": {
     "estampida-2029": {
       "event_code": "PE7UK",
@@ -181,6 +181,18 @@
       "server_url": "https://condiment-hefty-celery.ngrok-free.dev",
       "creado_en": "2026-12-13T14:32:24.764767+00:00",
       "actualizado_en": "2026-12-15T23:01:42.960787+00:00"
+    },
+    "categoria-12-y-13": {
+      "event_code": "4GNYZ",
+      "nombre": "CATEGORIA 12 Y 13",
+      "slug": "categoria-12-y-13",
+      "etapa_id": 15,
+      "etapa": 15,
+      "modalidad": "xco",
+      "estado": "en_vivo",
+      "server_url": "https://condiment-hefty-celery.ngrok-free.dev",
+      "creado_en": "2026-12-15T23:03:33.449423+00:00",
+      "actualizado_en": "2026-12-15T23:03:33.449437+00:00"
     }
   }
 }
