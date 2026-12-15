@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado_en": "2026-12-15T23:09:40.507872+00:00",
+  "actualizado_en": "2026-12-15T23:37:42.279391+00:00",
   "eventos": {
     "estampida-2029": {
       "event_code": "PE7UK",
@@ -188,11 +188,11 @@
       "slug": "categoria-12-y-13",
       "etapa_id": 15,
       "etapa": 15,
-      "modalidad": "XCO",
-      "estado": "LIVE",
+      "modalidad": "xco",
+      "estado": "en_vivo",
       "server_url": "https://condiment-hefty-celery.ngrok-free.dev",
       "creado_en": "2026-12-15T23:03:33.449423+00:00",
-      "actualizado_en": "2026-12-15T23:09:40.036338+00:00"
+      "actualizado_en": "2026-12-15T23:37:41.908982+00:00"
     }
   }
 }
