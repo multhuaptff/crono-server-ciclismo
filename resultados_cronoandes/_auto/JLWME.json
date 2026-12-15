@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-13T14:46:56.152720+00:00",
-  "server_time": "2026-12-13T14:46:56.204466+00:00",
+  "actualizado_en": "2026-12-15T23:01:43.665316+00:00",
+  "server_time": "2026-12-15T23:01:44.430607+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -32,7 +32,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 133.983415,
       "ultima_vuelta_timestamp": "2026-12-13T09:44:45.743686",
-      "uuid_salida": null,
+      "uuid_salida": "d33b3f27-9620-49f9-9357-bb446f868a11",
       "uuid_llegada": "08dd759b-e923-49a7-aca1-7157c02c22c9",
       "vueltas": [
         {
@@ -71,7 +71,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 137.069477,
       "ultima_vuelta_timestamp": "2026-12-13T09:44:48.829748",
-      "uuid_salida": null,
+      "uuid_salida": "1d626871-bc10-46d4-a552-6993e26de03e",
       "uuid_llegada": "f040ae95-a99a-4696-ada3-ee690e238147",
       "vueltas": [
         {
@@ -110,7 +110,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 142.023484,
       "ultima_vuelta_timestamp": "2026-12-13T09:44:53.783755",
-      "uuid_salida": null,
+      "uuid_salida": "bf0d90e4-9045-4bdf-82cc-ba6d807432b5",
       "uuid_llegada": "d31afc95-a892-4a89-90c8-655211dab91d",
       "vueltas": [
         {
@@ -149,7 +149,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 152.945653,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:04.705924",
-      "uuid_salida": null,
+      "uuid_salida": "b315aa82-b119-4a26-a657-31f20fb7d57d",
       "uuid_llegada": "a88549b4-21a2-4732-ba26-c0939e3ba8ab",
       "vueltas": [
         {
@@ -188,7 +188,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 164.803673,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:16.563944",
-      "uuid_salida": null,
+      "uuid_salida": "9cf5df9b-d63b-40e9-9b7e-65b10ba123d9",
       "uuid_llegada": "9a7a5e1b-c174-41c2-9f95-8c17b0956e11",
       "vueltas": [
         {
@@ -227,7 +227,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 167.013551,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:18.773822",
-      "uuid_salida": null,
+      "uuid_salida": "8fc946be-2dcc-46f2-adce-0ea5a31d79b7",
       "uuid_llegada": "98e8d8d4-3eec-4e5b-83f2-8618d9041691",
       "vueltas": [
         {
@@ -243,6 +243,98 @@
       "diferencia_categoria_seg": 33.030136,
       "tiempos_vueltas": [
         167.013551
+      ]
+    },
+    {
+      "participante_id": 489,
+      "rfid": "",
+      "dorsal": "99",
+      "nombre": "WALDIR BENJAMIN PEREZ QUISPE",
+      "categoria": "2021 - 2022 CON PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:05:31.616985",
+      "llegada": "2026-12-13T10:08:18.977696",
+      "tiempo_total_seg": 167.36071099999998,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 68.720941,
+      "ultima_vuelta_timestamp": "2026-12-13T10:08:18.977696",
+      "uuid_salida": "32801e39-a7ea-438d-91a6-da14885404b9",
+      "uuid_llegada": "35a05cf3-0d88-4198-a18c-a8e020e136a7",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 98.63977,
+          "timestamp": "2026-12-13T10:07:10.256755",
+          "evento_crono_uuid": "65e6cff9-a629-4698-95d6-f64751baa212"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 68.720941,
+          "timestamp": "2026-12-13T10:08:18.977696",
+          "evento_crono_uuid": "35a05cf3-0d88-4198-a18c-a8e020e136a7"
+        }
+      ],
+      "puesto_general": 7,
+      "puesto_categoria": 1,
+      "diferencia_general_seg": 33.37729599999997,
+      "diferencia_categoria_seg": 0.0,
+      "tiempos_vueltas": [
+        98.63977,
+        68.720941
+      ]
+    },
+    {
+      "participante_id": 403,
+      "rfid": "",
+      "dorsal": "13",
+      "nombre": "SAID RAFAEL PENAFIEL CCOYURI",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:56:52.821406",
+      "tiempo_total_seg": 179.310977,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 81.013557,
+      "ultima_vuelta_timestamp": "2026-12-13T09:56:52.821406",
+      "uuid_salida": "c14d12f9-a924-4419-9a51-581853bdc7e4",
+      "uuid_llegada": "a5d114e7-4dbb-4f9c-a9ae-64fa3a8a11c2",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 98.29742,
+          "timestamp": "2026-12-13T09:55:31.807849",
+          "evento_crono_uuid": "49c1489a-23ae-4f6f-a4b2-b254a0f7e99a"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 81.013557,
+          "timestamp": "2026-12-13T09:56:52.821406",
+          "evento_crono_uuid": "a5d114e7-4dbb-4f9c-a9ae-64fa3a8a11c2"
+        }
+      ],
+      "puesto_general": 8,
+      "puesto_categoria": 1,
+      "diferencia_general_seg": 45.327562,
+      "diferencia_categoria_seg": 0.0,
+      "tiempos_vueltas": [
+        98.29742,
+        81.013557
       ]
     },
     {
@@ -266,7 +358,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 180.61517,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:32.375441",
-      "uuid_salida": null,
+      "uuid_salida": "5473c91f-1a47-40d8-8d6a-dc9ec4eba717",
       "uuid_llegada": "7fc25206-ff6b-4acb-b0ec-2a4f488457d2",
       "vueltas": [
         {
@@ -276,7 +368,7 @@
           "evento_crono_uuid": "7fc25206-ff6b-4acb-b0ec-2a4f488457d2"
         }
       ],
-      "puesto_general": 7,
+      "puesto_general": 9,
       "puesto_categoria": 7,
       "diferencia_general_seg": 46.631755,
       "diferencia_categoria_seg": 46.631755,
@@ -305,7 +397,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 181.633996,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:33.394267",
-      "uuid_salida": null,
+      "uuid_salida": "1ccff3c0-e60a-4ac8-86f8-6f4747e46388",
       "uuid_llegada": "cc6f6f51-da8d-4e80-aef0-990ea90e7433",
       "vueltas": [
         {
@@ -315,7 +407,7 @@
           "evento_crono_uuid": "cc6f6f51-da8d-4e80-aef0-990ea90e7433"
         }
       ],
-      "puesto_general": 8,
+      "puesto_general": 10,
       "puesto_categoria": 8,
       "diferencia_general_seg": 47.65058099999999,
       "diferencia_categoria_seg": 47.65058099999999,
@@ -344,7 +436,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 184.859334,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:36.619605",
-      "uuid_salida": null,
+      "uuid_salida": "95ace2fa-c329-4d8e-a0a8-3d48489bf544",
       "uuid_llegada": "fff56ffd-bb60-44ad-bda8-0cdd8d95926a",
       "vueltas": [
         {
@@ -354,12 +446,104 @@
           "evento_crono_uuid": "fff56ffd-bb60-44ad-bda8-0cdd8d95926a"
         }
       ],
-      "puesto_general": 9,
+      "puesto_general": 11,
       "puesto_categoria": 9,
       "diferencia_general_seg": 50.87591899999998,
       "diferencia_categoria_seg": 50.87591899999998,
       "tiempos_vueltas": [
         184.859334
+      ]
+    },
+    {
+      "participante_id": 447,
+      "rfid": "",
+      "dorsal": "57",
+      "nombre": "ISAEL SAYRI SALLO QUISPE",
+      "categoria": "2021 - 2022 CON PEDALES",
+      "club": "GRAVITY CUSCO",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:05:31.616985",
+      "llegada": "2026-12-13T10:08:36.691294",
+      "tiempo_total_seg": 185.074309,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 82.53582,
+      "ultima_vuelta_timestamp": "2026-12-13T10:08:36.691294",
+      "uuid_salida": "f7470bf2-1b6a-4ba1-98ba-004f029f8a3a",
+      "uuid_llegada": "f21834b7-5100-462f-9106-f6a50984de0d",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 102.538489,
+          "timestamp": "2026-12-13T10:07:14.155474",
+          "evento_crono_uuid": "225563fb-8768-4a36-9a5b-d1fb6505fe70"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 82.53582,
+          "timestamp": "2026-12-13T10:08:36.691294",
+          "evento_crono_uuid": "f21834b7-5100-462f-9106-f6a50984de0d"
+        }
+      ],
+      "puesto_general": 12,
+      "puesto_categoria": 2,
+      "diferencia_general_seg": 51.09089399999999,
+      "diferencia_categoria_seg": 17.71359800000002,
+      "tiempos_vueltas": [
+        102.538489,
+        82.53582
+      ]
+    },
+    {
+      "participante_id": 440,
+      "rfid": "",
+      "dorsal": "50",
+      "nombre": "EMIL J. CHOQUEHUANCA MELENDEZ",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:00.690360",
+      "tiempo_total_seg": 187.179931,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 79.967238,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:00.690360",
+      "uuid_salida": "270d1d84-357b-4187-a482-ca412c32c5b4",
+      "uuid_llegada": "18a2be02-40ad-4cdd-81b8-e6378ee8ea30",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 107.212693,
+          "timestamp": "2026-12-13T09:55:40.723122",
+          "evento_crono_uuid": "fc3b5832-37e9-427b-a9f4-6e64bb02bb7b"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 79.967238,
+          "timestamp": "2026-12-13T09:57:00.690360",
+          "evento_crono_uuid": "18a2be02-40ad-4cdd-81b8-e6378ee8ea30"
+        }
+      ],
+      "puesto_general": 13,
+      "puesto_categoria": 2,
+      "diferencia_general_seg": 53.196516,
+      "diferencia_categoria_seg": 7.868954000000002,
+      "tiempos_vueltas": [
+        107.212693,
+        79.967238
       ]
     },
     {
@@ -383,7 +567,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 189.751731,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:41.512002",
-      "uuid_salida": null,
+      "uuid_salida": "daf87cb1-c8a7-4271-a94a-704f6ce76419",
       "uuid_llegada": "4e9b372c-1d80-497d-a60f-f7e1c9cf6140",
       "vueltas": [
         {
@@ -393,7 +577,7 @@
           "evento_crono_uuid": "4e9b372c-1d80-497d-a60f-f7e1c9cf6140"
         }
       ],
-      "puesto_general": 10,
+      "puesto_general": 14,
       "puesto_categoria": 10,
       "diferencia_general_seg": 55.768316,
       "diferencia_categoria_seg": 55.768316,
@@ -422,7 +606,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 195.926167,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:47.686438",
-      "uuid_salida": null,
+      "uuid_salida": "c037c283-142f-4306-99e7-c2506f12a2b5",
       "uuid_llegada": "59bad558-62b4-4125-bddc-89d5525f1e1e",
       "vueltas": [
         {
@@ -432,7 +616,7 @@
           "evento_crono_uuid": "59bad558-62b4-4125-bddc-89d5525f1e1e"
         }
       ],
-      "puesto_general": 11,
+      "puesto_general": 15,
       "puesto_categoria": 11,
       "diferencia_general_seg": 61.942751999999984,
       "diferencia_categoria_seg": 61.942751999999984,
@@ -461,7 +645,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 198.946129,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:50.706400",
-      "uuid_salida": null,
+      "uuid_salida": "ae3c7851-dbc0-49d8-92a5-319de306812f",
       "uuid_llegada": "799132cf-adaa-4992-9ef0-15d42a768c59",
       "vueltas": [
         {
@@ -471,7 +655,7 @@
           "evento_crono_uuid": "799132cf-adaa-4992-9ef0-15d42a768c59"
         }
       ],
-      "puesto_general": 12,
+      "puesto_general": 16,
       "puesto_categoria": 12,
       "diferencia_general_seg": 64.962714,
       "diferencia_categoria_seg": 64.962714,
@@ -500,7 +684,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 200.783,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:52.543271",
-      "uuid_salida": null,
+      "uuid_salida": "2d53b8e2-3357-46e0-9cb2-a901a4389027",
       "uuid_llegada": "43590371-3777-4cd3-bddd-2a9f9ccf43f5",
       "vueltas": [
         {
@@ -510,12 +694,58 @@
           "evento_crono_uuid": "43590371-3777-4cd3-bddd-2a9f9ccf43f5"
         }
       ],
-      "puesto_general": 13,
+      "puesto_general": 17,
       "puesto_categoria": 13,
       "diferencia_general_seg": 66.79958499999998,
       "diferencia_categoria_seg": 66.79958499999998,
       "tiempos_vueltas": [
         200.783
+      ]
+    },
+    {
+      "participante_id": 407,
+      "rfid": "",
+      "dorsal": "17",
+      "nombre": "SEBASTIAN PALOMINO NUNEZ",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "TEAM GUNNERS PERU",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:16.008742",
+      "tiempo_total_seg": 202.498313,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 82.181577,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:16.008742",
+      "uuid_salida": "3b606a91-870f-4256-ba4f-5181d63e28d2",
+      "uuid_llegada": "1c28db75-8915-4f61-af7f-6b9403245121",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 120.316736,
+          "timestamp": "2026-12-13T09:55:53.827165",
+          "evento_crono_uuid": "592fc7c2-fc6d-4faf-a41a-1cc80db50028"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 82.181577,
+          "timestamp": "2026-12-13T09:57:16.008742",
+          "evento_crono_uuid": "1c28db75-8915-4f61-af7f-6b9403245121"
+        }
+      ],
+      "puesto_general": 18,
+      "puesto_categoria": 3,
+      "diferencia_general_seg": 68.51489799999999,
+      "diferencia_categoria_seg": 23.187335999999988,
+      "tiempos_vueltas": [
+        120.316736,
+        82.181577
       ]
     },
     {
@@ -539,7 +769,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 203.389233,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:55.149504",
-      "uuid_salida": null,
+      "uuid_salida": "c26102d4-4674-4f37-b6d7-a8e37a5d6627",
       "uuid_llegada": "8e4056a6-c8f7-4e33-934e-f340a4f422d0",
       "vueltas": [
         {
@@ -549,12 +779,58 @@
           "evento_crono_uuid": "8e4056a6-c8f7-4e33-934e-f340a4f422d0"
         }
       ],
-      "puesto_general": 14,
+      "puesto_general": 19,
       "puesto_categoria": 14,
       "diferencia_general_seg": 69.40581799999998,
       "diferencia_categoria_seg": 69.40581799999998,
       "tiempos_vueltas": [
         203.389233
+      ]
+    },
+    {
+      "participante_id": 454,
+      "rfid": "",
+      "dorsal": "64",
+      "nombre": "LEO SEBASTIAN HUAMAN SALLO",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:17.483622",
+      "tiempo_total_seg": 203.97319299999998,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 88.434317,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:17.483622",
+      "uuid_salida": "cc70e160-dc46-41ae-9260-5601de81dd3c",
+      "uuid_llegada": "99ee7872-46ac-4e23-8222-d0c183201e1d",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 115.538876,
+          "timestamp": "2026-12-13T09:55:49.049305",
+          "evento_crono_uuid": "48763b75-4ba8-4a08-a896-37d9dc7b2f85"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 88.434317,
+          "timestamp": "2026-12-13T09:57:17.483622",
+          "evento_crono_uuid": "99ee7872-46ac-4e23-8222-d0c183201e1d"
+        }
+      ],
+      "puesto_general": 20,
+      "puesto_categoria": 4,
+      "diferencia_general_seg": 69.98977799999997,
+      "diferencia_categoria_seg": 24.662215999999972,
+      "tiempos_vueltas": [
+        115.538876,
+        88.434317
       ]
     },
     {
@@ -578,7 +854,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 204.593331,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:56.353602",
-      "uuid_salida": null,
+      "uuid_salida": "bc0751c6-a36f-4123-9f84-bcf7f3c803cc",
       "uuid_llegada": "b3c66775-c2c5-4156-861f-a0d9c4231122",
       "vueltas": [
         {
@@ -588,7 +864,7 @@
           "evento_crono_uuid": "b3c66775-c2c5-4156-861f-a0d9c4231122"
         }
       ],
-      "puesto_general": 15,
+      "puesto_general": 21,
       "puesto_categoria": 15,
       "diferencia_general_seg": 70.609916,
       "diferencia_categoria_seg": 70.609916,
@@ -617,7 +893,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 206.772757,
       "ultima_vuelta_timestamp": "2026-12-13T09:45:58.533028",
-      "uuid_salida": null,
+      "uuid_salida": "141bb0fc-4037-4e6d-90d8-65c65591fb9a",
       "uuid_llegada": "c022ef5f-9ec3-4787-9950-238e734e2b94",
       "vueltas": [
         {
@@ -627,12 +903,58 @@
           "evento_crono_uuid": "c022ef5f-9ec3-4787-9950-238e734e2b94"
         }
       ],
-      "puesto_general": 16,
+      "puesto_general": 22,
       "puesto_categoria": 16,
       "diferencia_general_seg": 72.789342,
       "diferencia_categoria_seg": 72.789342,
       "tiempos_vueltas": [
         206.772757
+      ]
+    },
+    {
+      "participante_id": 493,
+      "rfid": "",
+      "dorsal": "103",
+      "nombre": "EVAN FRANCO MOLINA GUZMAN",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:20.764183",
+      "tiempo_total_seg": 207.25375400000001,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 87.943,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:20.764183",
+      "uuid_salida": "3ba44ddb-b906-4e38-a905-a768cbe53a6d",
+      "uuid_llegada": "b51af25d-fefe-4b00-b2c8-c9b559d42641",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 119.310754,
+          "timestamp": "2026-12-13T09:55:52.821183",
+          "evento_crono_uuid": "31f5b7f8-155c-493e-a901-ec0e24915a90"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 87.943,
+          "timestamp": "2026-12-13T09:57:20.764183",
+          "evento_crono_uuid": "b51af25d-fefe-4b00-b2c8-c9b559d42641"
+        }
+      ],
+      "puesto_general": 23,
+      "puesto_categoria": 5,
+      "diferencia_general_seg": 73.270339,
+      "diferencia_categoria_seg": 27.942777000000007,
+      "tiempos_vueltas": [
+        119.310754,
+        87.943
       ]
     },
     {
@@ -656,7 +978,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 210.730575,
       "ultima_vuelta_timestamp": "2026-12-13T09:46:02.490846",
-      "uuid_salida": null,
+      "uuid_salida": "b93bbf13-6fe1-4326-bf22-c3a5ff48c4fa",
       "uuid_llegada": "e8af6911-d115-4f80-94af-bbddde8f552c",
       "vueltas": [
         {
@@ -666,12 +988,58 @@
           "evento_crono_uuid": "e8af6911-d115-4f80-94af-bbddde8f552c"
         }
       ],
-      "puesto_general": 17,
+      "puesto_general": 24,
       "puesto_categoria": 17,
       "diferencia_general_seg": 76.74715999999998,
       "diferencia_categoria_seg": 76.74715999999998,
       "tiempos_vueltas": [
         210.730575
+      ]
+    },
+    {
+      "participante_id": 476,
+      "rfid": "",
+      "dorsal": "86",
+      "nombre": "DIYLAN SAID TTITO HUAMAN",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:28.639997",
+      "tiempo_total_seg": 215.129568,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 84.95128,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:28.639997",
+      "uuid_salida": "fc57d96d-6d5c-4ef0-aff7-f38667a76299",
+      "uuid_llegada": "e0b9ec66-eb28-4ab8-ae70-beae2467ded6",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 130.178288,
+          "timestamp": "2026-12-13T09:56:03.688717",
+          "evento_crono_uuid": "68081e98-255c-4c2e-9fb8-512fae45d8f8"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 84.95128,
+          "timestamp": "2026-12-13T09:57:28.639997",
+          "evento_crono_uuid": "e0b9ec66-eb28-4ab8-ae70-beae2467ded6"
+        }
+      ],
+      "puesto_general": 25,
+      "puesto_categoria": 6,
+      "diferencia_general_seg": 81.146153,
+      "diferencia_categoria_seg": 35.818591,
+      "tiempos_vueltas": [
+        130.178288,
+        84.95128
       ]
     },
     {
@@ -695,7 +1063,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 215.711361,
       "ultima_vuelta_timestamp": "2026-12-13T09:46:07.471632",
-      "uuid_salida": null,
+      "uuid_salida": "158cbcbb-ebab-4352-80ae-f7edd453e657",
       "uuid_llegada": "e454399b-969d-491d-8c9c-d664cb2f5e8a",
       "vueltas": [
         {
@@ -705,7 +1073,7 @@
           "evento_crono_uuid": "e454399b-969d-491d-8c9c-d664cb2f5e8a"
         }
       ],
-      "puesto_general": 18,
+      "puesto_general": 26,
       "puesto_categoria": 18,
       "diferencia_general_seg": 81.727946,
       "diferencia_categoria_seg": 81.727946,
@@ -734,7 +1102,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 221.267811,
       "ultima_vuelta_timestamp": "2026-12-13T09:46:13.028082",
-      "uuid_salida": null,
+      "uuid_salida": "fb57cb25-474a-45d0-acdf-701d388e5570",
       "uuid_llegada": "182e9551-0289-4849-a3e9-54b3448e9527",
       "vueltas": [
         {
@@ -744,12 +1112,104 @@
           "evento_crono_uuid": "182e9551-0289-4849-a3e9-54b3448e9527"
         }
       ],
-      "puesto_general": 19,
+      "puesto_general": 27,
       "puesto_categoria": 19,
       "diferencia_general_seg": 87.28439599999999,
       "diferencia_categoria_seg": 87.28439599999999,
       "tiempos_vueltas": [
         221.267811
+      ]
+    },
+    {
+      "participante_id": 410,
+      "rfid": "",
+      "dorsal": "20",
+      "nombre": "LIAM FABRIZIO SALAS CORBACHO",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:34.872401",
+      "tiempo_total_seg": 221.361972,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 89.750766,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:34.872401",
+      "uuid_salida": "e6852212-8094-493b-88d2-0ec77678140c",
+      "uuid_llegada": "cc1d6bab-ccb1-463d-8fd5-840920bc20ac",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 131.611206,
+          "timestamp": "2026-12-13T09:56:05.121635",
+          "evento_crono_uuid": "39234d1f-cc11-4338-a706-866c0ee1162c"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 89.750766,
+          "timestamp": "2026-12-13T09:57:34.872401",
+          "evento_crono_uuid": "cc1d6bab-ccb1-463d-8fd5-840920bc20ac"
+        }
+      ],
+      "puesto_general": 28,
+      "puesto_categoria": 7,
+      "diferencia_general_seg": 87.378557,
+      "diferencia_categoria_seg": 42.050995,
+      "tiempos_vueltas": [
+        131.611206,
+        89.750766
+      ]
+    },
+    {
+      "participante_id": 446,
+      "rfid": "",
+      "dorsal": "56",
+      "nombre": "DYLAN REYMER GUARDAPUCLLA ARREDONDO",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:37.141335",
+      "tiempo_total_seg": 223.63090599999998,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 90.422634,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:37.141335",
+      "uuid_salida": "a432b8c7-9873-4c11-b1ce-383eb9d1baf2",
+      "uuid_llegada": "a6f41f2f-5bb2-42c0-8ae4-552c841f4e66",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 133.208272,
+          "timestamp": "2026-12-13T09:56:06.718701",
+          "evento_crono_uuid": "55f3a55d-2446-4a4e-b498-c925f0a7be52"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 90.422634,
+          "timestamp": "2026-12-13T09:57:37.141335",
+          "evento_crono_uuid": "a6f41f2f-5bb2-42c0-8ae4-552c841f4e66"
+        }
+      ],
+      "puesto_general": 29,
+      "puesto_categoria": 8,
+      "diferencia_general_seg": 89.64749099999997,
+      "diferencia_categoria_seg": 44.31992899999997,
+      "tiempos_vueltas": [
+        133.208272,
+        90.422634
       ]
     },
     {
@@ -773,7 +1233,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 228.907472,
       "ultima_vuelta_timestamp": "2026-12-13T09:46:20.667743",
-      "uuid_salida": null,
+      "uuid_salida": "b3ac00f2-db1f-4e1a-add5-3e0c302a71f8",
       "uuid_llegada": "1b2e280a-1749-4329-80ed-53168276dbe3",
       "vueltas": [
         {
@@ -783,12 +1243,58 @@
           "evento_crono_uuid": "1b2e280a-1749-4329-80ed-53168276dbe3"
         }
       ],
-      "puesto_general": 20,
+      "puesto_general": 30,
       "puesto_categoria": 20,
       "diferencia_general_seg": 94.924057,
       "diferencia_categoria_seg": 94.924057,
       "tiempos_vueltas": [
         228.907472
+      ]
+    },
+    {
+      "participante_id": 396,
+      "rfid": "",
+      "dorsal": "6",
+      "nombre": "SALIM AMENADIEL MANCILLA YUPANQUI",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:46.355060",
+      "tiempo_total_seg": 232.844631,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 98.226054,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:46.355060",
+      "uuid_salida": "a99a988c-71d0-4ec8-9af2-5244975f91cc",
+      "uuid_llegada": "071789ef-54ce-4c7c-b963-f73eb30c7a24",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 134.618577,
+          "timestamp": "2026-12-13T09:56:08.129006",
+          "evento_crono_uuid": "84f44b5a-2a93-4255-967f-f065e2b2520e"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 98.226054,
+          "timestamp": "2026-12-13T09:57:46.355060",
+          "evento_crono_uuid": "071789ef-54ce-4c7c-b963-f73eb30c7a24"
+        }
+      ],
+      "puesto_general": 31,
+      "puesto_categoria": 9,
+      "diferencia_general_seg": 98.86121599999998,
+      "diferencia_categoria_seg": 53.533653999999984,
+      "tiempos_vueltas": [
+        134.618577,
+        98.226054
       ]
     },
     {
@@ -812,7 +1318,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 235.573866,
       "ultima_vuelta_timestamp": "2026-12-13T09:46:27.334137",
-      "uuid_salida": null,
+      "uuid_salida": "d479e21b-905a-4bb8-b2be-1ff96f6fc3c7",
       "uuid_llegada": "b0837def-ea89-4a10-ac5f-4aec373488fe",
       "vueltas": [
         {
@@ -822,12 +1328,58 @@
           "evento_crono_uuid": "b0837def-ea89-4a10-ac5f-4aec373488fe"
         }
       ],
-      "puesto_general": 21,
+      "puesto_general": 32,
       "puesto_categoria": 21,
       "diferencia_general_seg": 101.590451,
       "diferencia_categoria_seg": 101.590451,
       "tiempos_vueltas": [
         235.573866
+      ]
+    },
+    {
+      "participante_id": 434,
+      "rfid": "",
+      "dorsal": "44",
+      "nombre": "PARIS ADRIEL SINTI HUISA",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:57:50.030023",
+      "tiempo_total_seg": 236.51959399999998,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 92.104821,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:50.030023",
+      "uuid_salida": "56f69230-6d26-48ac-853f-ab9069e251d5",
+      "uuid_llegada": "2c8fb271-f626-4286-865c-69e1169c947c",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 144.414773,
+          "timestamp": "2026-12-13T09:56:17.925202",
+          "evento_crono_uuid": "e32f8ce3-55b7-4b90-940f-35f3ef665c7a"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 92.104821,
+          "timestamp": "2026-12-13T09:57:50.030023",
+          "evento_crono_uuid": "2c8fb271-f626-4286-865c-69e1169c947c"
+        }
+      ],
+      "puesto_general": 33,
+      "puesto_categoria": 10,
+      "diferencia_general_seg": 102.53617899999998,
+      "diferencia_categoria_seg": 57.208616999999975,
+      "tiempos_vueltas": [
+        144.414773,
+        92.104821
       ]
     },
     {
@@ -851,7 +1403,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 239.242869,
       "ultima_vuelta_timestamp": "2026-12-13T09:46:31.003140",
-      "uuid_salida": null,
+      "uuid_salida": "e0d1d5e6-766a-46e5-b36d-8eaa4c76e189",
       "uuid_llegada": "3527cda9-7ad0-4609-b505-716759d7a749",
       "vueltas": [
         {
@@ -861,12 +1413,104 @@
           "evento_crono_uuid": "3527cda9-7ad0-4609-b505-716759d7a749"
         }
       ],
-      "puesto_general": 22,
+      "puesto_general": 34,
       "puesto_categoria": 22,
       "diferencia_general_seg": 105.259454,
       "diferencia_categoria_seg": 105.259454,
       "tiempos_vueltas": [
         239.242869
+      ]
+    },
+    {
+      "participante_id": 414,
+      "rfid": "",
+      "dorsal": "24",
+      "nombre": "LUKA MATHEO BAUTISTA ARONE",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "PIKIS CLUB ABANCAY",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:58:04.423573",
+      "tiempo_total_seg": 250.913144,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 125.375354,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:04.423573",
+      "uuid_salida": "ed095b22-81d8-4689-b497-247ce34f3455",
+      "uuid_llegada": "b81d6026-a81d-4e90-8db1-34508156e55b",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 125.53779,
+          "timestamp": "2026-12-13T09:55:59.048219",
+          "evento_crono_uuid": "1e96da4d-b906-4b20-bc9e-a8262ac85910"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 125.375354,
+          "timestamp": "2026-12-13T09:58:04.423573",
+          "evento_crono_uuid": "b81d6026-a81d-4e90-8db1-34508156e55b"
+        }
+      ],
+      "puesto_general": 35,
+      "puesto_categoria": 11,
+      "diferencia_general_seg": 116.92972899999998,
+      "diferencia_categoria_seg": 71.60216699999998,
+      "tiempos_vueltas": [
+        125.53779,
+        125.375354
+      ]
+    },
+    {
+      "participante_id": 491,
+      "rfid": "",
+      "dorsal": "101",
+      "nombre": "EVANS VALENTINO CONDE ESPINOZA",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:58:05.441816",
+      "tiempo_total_seg": 251.931387,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 103.29144,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:05.441816",
+      "uuid_salida": "550472b3-51a0-4af7-b58e-b0edc6dea195",
+      "uuid_llegada": "31e5b87b-4f8d-475b-a5c4-ae9fd151b682",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 148.639947,
+          "timestamp": "2026-12-13T09:56:22.150376",
+          "evento_crono_uuid": "eacb0df4-9ef2-42af-90ef-1901c9dc35ee"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 103.29144,
+          "timestamp": "2026-12-13T09:58:05.441816",
+          "evento_crono_uuid": "31e5b87b-4f8d-475b-a5c4-ae9fd151b682"
+        }
+      ],
+      "puesto_general": 36,
+      "puesto_categoria": 12,
+      "diferencia_general_seg": 117.947972,
+      "diferencia_categoria_seg": 72.62040999999999,
+      "tiempos_vueltas": [
+        148.639947,
+        103.29144
       ]
     },
     {
@@ -890,7 +1534,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 252.552872,
       "ultima_vuelta_timestamp": "2026-12-13T09:46:44.313143",
-      "uuid_salida": null,
+      "uuid_salida": "ba2bc3e0-b2f0-46f1-9a42-a4890c367a5f",
       "uuid_llegada": "0d343bba-8116-46f5-9b2c-a191b6effd49",
       "vueltas": [
         {
@@ -900,7 +1544,7 @@
           "evento_crono_uuid": "0d343bba-8116-46f5-9b2c-a191b6effd49"
         }
       ],
-      "puesto_general": 23,
+      "puesto_general": 37,
       "puesto_categoria": 23,
       "diferencia_general_seg": 118.569457,
       "diferencia_categoria_seg": 118.569457,
@@ -929,7 +1573,7 @@
       "vueltas_restantes": 0,
       "ultima_vuelta_seg": 253.975391,
       "ultima_vuelta_timestamp": "2026-12-13T09:46:45.735662",
-      "uuid_salida": null,
+      "uuid_salida": "06d8d25f-ea15-4694-9dd9-f07715906c5b",
       "uuid_llegada": "fa39ce68-b1dc-4277-a64b-c4e0e1be2cc6",
       "vueltas": [
         {
@@ -939,18 +1583,4335 @@
           "evento_crono_uuid": "fa39ce68-b1dc-4277-a64b-c4e0e1be2cc6"
         }
       ],
-      "puesto_general": 24,
+      "puesto_general": 38,
       "puesto_categoria": 24,
       "diferencia_general_seg": 119.991976,
       "diferencia_categoria_seg": 119.991976,
       "tiempos_vueltas": [
         253.975391
       ]
+    },
+    {
+      "participante_id": 433,
+      "rfid": "",
+      "dorsal": "43",
+      "nombre": "FABRIZIO ADRIANO SALIZAR HOLGADO",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "INFANTIL",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:58:08.239978",
+      "tiempo_total_seg": 254.72954900000002,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 102.841412,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:08.239978",
+      "uuid_salida": "1b6fe5a3-80c6-473f-b9c8-df30c1db7d89",
+      "uuid_llegada": "d694b8b4-b0a5-40a5-b569-a7a6dcd85d49",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 151.888137,
+          "timestamp": "2026-12-13T09:56:25.398566",
+          "evento_crono_uuid": "08f6a44d-5e1d-4a73-b322-fc92bebaf766"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 102.841412,
+          "timestamp": "2026-12-13T09:58:08.239978",
+          "evento_crono_uuid": "d694b8b4-b0a5-40a5-b569-a7a6dcd85d49"
+        }
+      ],
+      "puesto_general": 39,
+      "puesto_categoria": 13,
+      "diferencia_general_seg": 120.74613400000001,
+      "diferencia_categoria_seg": 75.41857200000001,
+      "tiempos_vueltas": [
+        151.888137,
+        102.841412
+      ]
+    },
+    {
+      "participante_id": 418,
+      "rfid": "",
+      "dorsal": "28",
+      "nombre": "LIAM CALEB PAMPAS INCA ROCA",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:58:09.890347",
+      "tiempo_total_seg": 256.379918,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 103.449485,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:09.890347",
+      "uuid_salida": "9953c21e-0a57-4502-916e-b399bc63b000",
+      "uuid_llegada": "7c42ef84-4dcf-40ce-a653-cf80b7c58eaf",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 152.930433,
+          "timestamp": "2026-12-13T09:56:26.440862",
+          "evento_crono_uuid": "8dde7675-27fd-43c2-8927-26e7750613d3"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 103.449485,
+          "timestamp": "2026-12-13T09:58:09.890347",
+          "evento_crono_uuid": "7c42ef84-4dcf-40ce-a653-cf80b7c58eaf"
+        }
+      ],
+      "puesto_general": 40,
+      "puesto_categoria": 14,
+      "diferencia_general_seg": 122.39650299999997,
+      "diferencia_categoria_seg": 77.06894099999997,
+      "tiempos_vueltas": [
+        152.930433,
+        103.449485
+      ]
+    },
+    {
+      "participante_id": 503,
+      "rfid": "",
+      "dorsal": "113",
+      "nombre": "SAMIN GAEL TUPA GAMBOA",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "CUSCO",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:58:12.127661",
+      "tiempo_total_seg": 258.617232,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 115.838406,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:12.127661",
+      "uuid_salida": "3c3360b2-3d33-484a-a8f9-06df4e2715e9",
+      "uuid_llegada": "a7c21d6f-3377-4c08-b08a-3c6a2e04a596",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 142.778826,
+          "timestamp": "2026-12-13T09:56:16.289255",
+          "evento_crono_uuid": "fdc39b05-16b7-4540-ac10-94cd1bfb5a64"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 115.838406,
+          "timestamp": "2026-12-13T09:58:12.127661",
+          "evento_crono_uuid": "a7c21d6f-3377-4c08-b08a-3c6a2e04a596"
+        }
+      ],
+      "puesto_general": 41,
+      "puesto_categoria": 15,
+      "diferencia_general_seg": 124.633817,
+      "diferencia_categoria_seg": 79.306255,
+      "tiempos_vueltas": [
+        142.778826,
+        115.838406
+      ]
+    },
+    {
+      "participante_id": 427,
+      "rfid": "",
+      "dorsal": "37",
+      "nombre": "JAN JAFET",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:58:14.010301",
+      "tiempo_total_seg": 260.499872,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 109.804211,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:14.010301",
+      "uuid_salida": "d16f41ab-88cf-48ff-8164-d70363f57baa",
+      "uuid_llegada": "93a2555d-23bd-4f0a-a8e6-303962db1b9b",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 150.695661,
+          "timestamp": "2026-12-13T09:56:24.206090",
+          "evento_crono_uuid": "afb4b8b7-dcc4-44f3-ada6-5f9044e024f9"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 109.804211,
+          "timestamp": "2026-12-13T09:58:14.010301",
+          "evento_crono_uuid": "93a2555d-23bd-4f0a-a8e6-303962db1b9b"
+        }
+      ],
+      "puesto_general": 42,
+      "puesto_categoria": 16,
+      "diferencia_general_seg": 126.51645699999997,
+      "diferencia_categoria_seg": 81.18889499999997,
+      "tiempos_vueltas": [
+        150.695661,
+        109.804211
+      ]
+    },
+    {
+      "participante_id": 401,
+      "rfid": "",
+      "dorsal": "11",
+      "nombre": "MAXIMILIANO MORALES ANDRADE",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "MOTOS TOMMY",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:58:20.289415",
+      "tiempo_total_seg": 266.778986,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 112.55941,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:20.289415",
+      "uuid_salida": "6aaa387d-7449-4a29-803d-0806c3c8b94d",
+      "uuid_llegada": "4acdcdcb-e002-45a2-b153-df9f08317888",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 154.219576,
+          "timestamp": "2026-12-13T09:56:27.730005",
+          "evento_crono_uuid": "f7f7ec8d-117b-4aa7-98ee-04c7e28dff02"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 112.55941,
+          "timestamp": "2026-12-13T09:58:20.289415",
+          "evento_crono_uuid": "4acdcdcb-e002-45a2-b153-df9f08317888"
+        }
+      ],
+      "puesto_general": 43,
+      "puesto_categoria": 17,
+      "diferencia_general_seg": 132.79557099999997,
+      "diferencia_categoria_seg": 87.46800899999997,
+      "tiempos_vueltas": [
+        154.219576,
+        112.55941
+      ]
+    },
+    {
+      "participante_id": 471,
+      "rfid": "",
+      "dorsal": "81",
+      "nombre": "KATE ALESSIA CUSI HUALLPA",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:58:48.196698",
+      "tiempo_total_seg": 294.686269,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 118.687436,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:48.196698",
+      "uuid_salida": "ac90e11e-938a-4b41-b32f-0a6834ba6797",
+      "uuid_llegada": "f061e28c-a161-440c-9ced-59a371ad25c1",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 175.998833,
+          "timestamp": "2026-12-13T09:56:49.509262",
+          "evento_crono_uuid": "cb843837-95ec-47a6-ad6d-6b9baf7f1baa"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 118.687436,
+          "timestamp": "2026-12-13T09:58:48.196698",
+          "evento_crono_uuid": "f061e28c-a161-440c-9ced-59a371ad25c1"
+        }
+      ],
+      "puesto_general": 44,
+      "puesto_categoria": 18,
+      "diferencia_general_seg": 160.70285399999997,
+      "diferencia_categoria_seg": 115.37529199999997,
+      "tiempos_vueltas": [
+        175.998833,
+        118.687436
+      ]
+    },
+    {
+      "participante_id": 413,
+      "rfid": "",
+      "dorsal": "23",
+      "nombre": "GIULIA CHLOE PEREZ CARBAJAL",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:47:27.571437",
+      "tiempo_total_seg": 295.811166,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 295.811166,
+      "ultima_vuelta_timestamp": "2026-12-13T09:47:27.571437",
+      "uuid_salida": "7252c5bc-f03c-4aff-a753-26b3d271b2a6",
+      "uuid_llegada": "8b9ac70b-feaf-435d-886a-d51c89f7f33c",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 295.811166,
+          "timestamp": "2026-12-13T09:47:27.571437",
+          "evento_crono_uuid": "8b9ac70b-feaf-435d-886a-d51c89f7f33c"
+        }
+      ],
+      "puesto_general": 45,
+      "puesto_categoria": 25,
+      "diferencia_general_seg": 161.827751,
+      "diferencia_categoria_seg": 161.827751,
+      "tiempos_vueltas": [
+        295.811166
+      ]
+    },
+    {
+      "participante_id": 495,
+      "rfid": "",
+      "dorsal": "105",
+      "nombre": "RACHEL ANTONELLA ROQUE ZUNIGA",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-13T09:59:00.702488",
+      "tiempo_total_seg": 307.192059,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 160.446948,
+      "ultima_vuelta_timestamp": "2026-12-13T09:59:00.702488",
+      "uuid_salida": "ed0f846e-5d1e-4e4b-8fd6-e3ca6d4d41dc",
+      "uuid_llegada": "93429942-8974-4dd9-ba8e-cf1aac7180fc",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 146.745111,
+          "timestamp": "2026-12-13T09:56:20.255540",
+          "evento_crono_uuid": "f2725949-6c3b-4dfc-a016-bbcc1740360e"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 160.446948,
+          "timestamp": "2026-12-13T09:59:00.702488",
+          "evento_crono_uuid": "93429942-8974-4dd9-ba8e-cf1aac7180fc"
+        }
+      ],
+      "puesto_general": 46,
+      "puesto_categoria": 19,
+      "diferencia_general_seg": 173.20864399999996,
+      "diferencia_categoria_seg": 127.88108199999996,
+      "tiempos_vueltas": [
+        146.745111,
+        160.446948
+      ]
+    },
+    {
+      "participante_id": 473,
+      "rfid": "",
+      "dorsal": "83",
+      "nombre": "MATTHEW JHON OLMEDA CCONISLLA",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": "2026-12-13T09:47:42.089553",
+      "tiempo_total_seg": 310.329282,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 310.329282,
+      "ultima_vuelta_timestamp": "2026-12-13T09:47:42.089553",
+      "uuid_salida": "7dced0a5-2ebf-4193-9898-e2b7f519a8b2",
+      "uuid_llegada": "81142b36-4306-4ff7-b7aa-156c1ba6e559",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 310.329282,
+          "timestamp": "2026-12-13T09:47:42.089553",
+          "evento_crono_uuid": "81142b36-4306-4ff7-b7aa-156c1ba6e559"
+        }
+      ],
+      "puesto_general": 47,
+      "puesto_categoria": 26,
+      "diferencia_general_seg": 176.34586699999997,
+      "diferencia_categoria_seg": 176.34586699999997,
+      "tiempos_vueltas": [
+        310.329282
+      ]
+    },
+    {
+      "participante_id": 436,
+      "rfid": "",
+      "dorsal": "46",
+      "nombre": "DYLAN GAEL LOAYZA YABARRENA",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "CIBI KIDS",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:26:12.053026",
+      "tiempo_total_seg": 668.563306,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 220.026662,
+      "ultima_vuelta_timestamp": "2026-12-13T10:26:12.053026",
+      "uuid_salida": "8cdce02e-5569-4957-a7b2-e92e80780bc0",
+      "uuid_llegada": "067a4415-be2a-4549-9676-8488623bf7a8",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 235.946526,
+          "timestamp": "2026-12-13T10:18:59.436246",
+          "evento_crono_uuid": "bb33c611-ef0b-47fe-8bfb-58cb23911b0e"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 212.590118,
+          "timestamp": "2026-12-13T10:22:32.026364",
+          "evento_crono_uuid": "be93a80c-c9a6-4801-ba21-25ca16216a45"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 220.026662,
+          "timestamp": "2026-12-13T10:26:12.053026",
+          "evento_crono_uuid": "067a4415-be2a-4549-9676-8488623bf7a8"
+        }
+      ],
+      "puesto_general": 48,
+      "puesto_categoria": 1,
+      "diferencia_general_seg": 534.579891,
+      "diferencia_categoria_seg": 0.0,
+      "tiempos_vueltas": [
+        235.946526,
+        212.590118,
+        220.026662
+      ]
+    },
+    {
+      "participante_id": 420,
+      "rfid": "",
+      "dorsal": "30",
+      "nombre": "ABDIEL JOSE HUAMAN QUISPE",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "ANTA COMPONE",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:26:40.420175",
+      "tiempo_total_seg": 696.930455,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 235.938162,
+      "ultima_vuelta_timestamp": "2026-12-13T10:26:40.420175",
+      "uuid_salida": "03388e60-af11-4175-9a8e-6088b49f41c6",
+      "uuid_llegada": "0e78d07e-7172-4a2f-9b1a-e74132ea03b6",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 234.328089,
+          "timestamp": "2026-12-13T10:18:57.817809",
+          "evento_crono_uuid": "b677b028-8f58-4640-a18d-be1c36247e77"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 226.664204,
+          "timestamp": "2026-12-13T10:22:44.482013",
+          "evento_crono_uuid": "313e5dea-139f-46d0-9be2-565e287e994b"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 235.938162,
+          "timestamp": "2026-12-13T10:26:40.420175",
+          "evento_crono_uuid": "0e78d07e-7172-4a2f-9b1a-e74132ea03b6"
+        }
+      ],
+      "puesto_general": 49,
+      "puesto_categoria": 2,
+      "diferencia_general_seg": 562.94704,
+      "diferencia_categoria_seg": 28.36714900000004,
+      "tiempos_vueltas": [
+        234.328089,
+        226.664204,
+        235.938162
+      ]
+    },
+    {
+      "participante_id": 430,
+      "rfid": "",
+      "dorsal": "40",
+      "nombre": "JOAO LUCAS CHIPAYO AYALA",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:27:24.300251",
+      "tiempo_total_seg": 740.810531,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 240.127365,
+      "ultima_vuelta_timestamp": "2026-12-13T10:27:24.300251",
+      "uuid_salida": "603b7dc0-b2c6-47e2-926c-89a7bd82e650",
+      "uuid_llegada": "06a2cf2d-64ba-4606-8a4c-c1ace985a85d",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 252.895766,
+          "timestamp": "2026-12-13T10:19:16.385486",
+          "evento_crono_uuid": "44035806-e3c8-4028-bd77-470155ec8793"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 247.7874,
+          "timestamp": "2026-12-13T10:23:24.172886",
+          "evento_crono_uuid": "986b908b-461d-498d-b239-de277f58e845"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 240.127365,
+          "timestamp": "2026-12-13T10:27:24.300251",
+          "evento_crono_uuid": "06a2cf2d-64ba-4606-8a4c-c1ace985a85d"
+        }
+      ],
+      "puesto_general": 50,
+      "puesto_categoria": 3,
+      "diferencia_general_seg": 606.8271159999999,
+      "diferencia_categoria_seg": 72.24722499999996,
+      "tiempos_vueltas": [
+        252.895766,
+        247.7874,
+        240.127365
+      ]
+    },
+    {
+      "participante_id": 404,
+      "rfid": "",
+      "dorsal": "14",
+      "nombre": "BARNABY DAVID OLAYUNCA BALSA",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "DOWNHILL SACRED VALLEY - URUBAMBA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:27:52.854604",
+      "tiempo_total_seg": 769.364884,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 253.663956,
+      "ultima_vuelta_timestamp": "2026-12-13T10:27:52.854604",
+      "uuid_salida": "b4974d92-17df-47d1-8e78-b723981114ef",
+      "uuid_llegada": "e9d96760-70b1-4e83-9a42-9986ca9d39bb",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 269.905946,
+          "timestamp": "2026-12-13T10:19:33.395666",
+          "evento_crono_uuid": "338fe950-dd44-4d81-98d6-860795b4b498"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 245.794982,
+          "timestamp": "2026-12-13T10:23:39.190648",
+          "evento_crono_uuid": "7561020f-a7db-4455-adda-178bd20492a5"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 253.663956,
+          "timestamp": "2026-12-13T10:27:52.854604",
+          "evento_crono_uuid": "e9d96760-70b1-4e83-9a42-9986ca9d39bb"
+        }
+      ],
+      "puesto_general": 51,
+      "puesto_categoria": 4,
+      "diferencia_general_seg": 635.3814689999999,
+      "diferencia_categoria_seg": 100.80157799999995,
+      "tiempos_vueltas": [
+        269.905946,
+        245.794982,
+        253.663956
+      ]
+    },
+    {
+      "participante_id": 461,
+      "rfid": "",
+      "dorsal": "71",
+      "nombre": "DILAN VILLALOBOS NUNEZ",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:28:40.787972",
+      "tiempo_total_seg": 817.298252,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 267.711157,
+      "ultima_vuelta_timestamp": "2026-12-13T10:28:40.787972",
+      "uuid_salida": "9ab05176-0b21-4ffa-bd26-3cbf2bbb6d41",
+      "uuid_llegada": "0936fb92-be3c-4eca-86fb-93c1d4c76d7a",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 292.203188,
+          "timestamp": "2026-12-13T10:19:55.692908",
+          "evento_crono_uuid": "e08e1a2e-7291-407f-b1fd-a09f2b08c666"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 257.383907,
+          "timestamp": "2026-12-13T10:24:13.076815",
+          "evento_crono_uuid": "b7984239-3471-4bc9-bc9e-f3b36bcd78aa"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 267.711157,
+          "timestamp": "2026-12-13T10:28:40.787972",
+          "evento_crono_uuid": "0936fb92-be3c-4eca-86fb-93c1d4c76d7a"
+        }
+      ],
+      "puesto_general": 52,
+      "puesto_categoria": 5,
+      "diferencia_general_seg": 683.314837,
+      "diferencia_categoria_seg": 148.73494600000004,
+      "tiempos_vueltas": [
+        292.203188,
+        257.383907,
+        267.711157
+      ]
+    },
+    {
+      "participante_id": 490,
+      "rfid": "",
+      "dorsal": "100",
+      "nombre": "LYAN SNEIJDER PUMA CERECEDA",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "CIBI",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:54:07.828556",
+      "tiempo_total_seg": 828.201218,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 201.808807,
+      "ultima_vuelta_timestamp": "2026-12-13T10:54:07.828556",
+      "uuid_salida": "1e0c2e1f-baa1-444e-8f51-25a809d06ac7",
+      "uuid_llegada": "d556390a-2d61-4ee0-a33b-fe33990b6fd8",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 224.341712,
+          "timestamp": "2026-12-13T10:44:03.969050",
+          "evento_crono_uuid": "67e9d213-14fa-4a74-a4c5-cf2f696ff8d0"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 197.618259,
+          "timestamp": "2026-12-13T10:47:21.587309",
+          "evento_crono_uuid": "82e5cddd-0d43-4895-b4a4-8be105661c01"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 204.43244,
+          "timestamp": "2026-12-13T10:50:46.019749",
+          "evento_crono_uuid": "351fc0d7-5250-4ba3-b2d9-14637b059f14"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 201.808807,
+          "timestamp": "2026-12-13T10:54:07.828556",
+          "evento_crono_uuid": "d556390a-2d61-4ee0-a33b-fe33990b6fd8"
+        }
+      ],
+      "puesto_general": 53,
+      "puesto_categoria": 1,
+      "diferencia_general_seg": 694.217803,
+      "diferencia_categoria_seg": 0.0,
+      "tiempos_vueltas": [
+        224.341712,
+        197.618259,
+        204.43244,
+        201.808807
+      ]
+    },
+    {
+      "participante_id": 424,
+      "rfid": "",
+      "dorsal": "34",
+      "nombre": "THADEO BENJAMIN PERALES CARHUARUPAY",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "CIBI",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:28:52.977442",
+      "tiempo_total_seg": 829.4877220000001,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 259.263454,
+      "ultima_vuelta_timestamp": "2026-12-13T10:28:52.977442",
+      "uuid_salida": "8f3bd554-0b04-414b-8183-9425f3311275",
+      "uuid_llegada": "2d413607-ecfd-4fec-b02f-f54f5d300ba7",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 301.818662,
+          "timestamp": "2026-12-13T10:20:05.308382",
+          "evento_crono_uuid": "f88e4617-d87c-4cda-b8ee-beceda9a4aa5"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 268.405606,
+          "timestamp": "2026-12-13T10:24:33.713988",
+          "evento_crono_uuid": "db1fe9bd-85ba-4ba7-b10b-c3706504f66b"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 259.263454,
+          "timestamp": "2026-12-13T10:28:52.977442",
+          "evento_crono_uuid": "2d413607-ecfd-4fec-b02f-f54f5d300ba7"
+        }
+      ],
+      "puesto_general": 54,
+      "puesto_categoria": 6,
+      "diferencia_general_seg": 695.504307,
+      "diferencia_categoria_seg": 160.92441600000006,
+      "tiempos_vueltas": [
+        301.818662,
+        268.405606,
+        259.263454
+      ]
+    },
+    {
+      "participante_id": 470,
+      "rfid": "",
+      "dorsal": "80",
+      "nombre": "LUNA GAELA CHOSEC",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:54:20.838995",
+      "tiempo_total_seg": 841.2116570000001,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 207.864278,
+      "ultima_vuelta_timestamp": "2026-12-13T10:54:20.838995",
+      "uuid_salida": "d81d9d0e-2964-4875-9d4a-7d90a2866589",
+      "uuid_llegada": "503a4c57-20fa-4312-a143-4e62e3641a88",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 237.331462,
+          "timestamp": "2026-12-13T10:44:16.958800",
+          "evento_crono_uuid": "4ff06da4-ffe0-42c9-be6b-17bf018f8bc5"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 195.729307,
+          "timestamp": "2026-12-13T10:47:32.688107",
+          "evento_crono_uuid": "4c2d1137-d90c-4f56-92b6-5f6d4530d2c8"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 200.28661,
+          "timestamp": "2026-12-13T10:50:52.974717",
+          "evento_crono_uuid": "b9d8c56f-b140-484a-831c-839b59456d14"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 207.864278,
+          "timestamp": "2026-12-13T10:54:20.838995",
+          "evento_crono_uuid": "503a4c57-20fa-4312-a143-4e62e3641a88"
+        }
+      ],
+      "puesto_general": 55,
+      "puesto_categoria": 2,
+      "diferencia_general_seg": 707.228242,
+      "diferencia_categoria_seg": 13.01043900000002,
+      "tiempos_vueltas": [
+        237.331462,
+        195.729307,
+        200.28661,
+        207.864278
+      ]
+    },
+    {
+      "participante_id": 398,
+      "rfid": "",
+      "dorsal": "8",
+      "nombre": "LARRI GUSTAVO ALVAREZ SALOMA",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:29:05.909663",
+      "tiempo_total_seg": 842.419943,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 283.291747,
+      "ultima_vuelta_timestamp": "2026-12-13T10:29:05.909663",
+      "uuid_salida": "2a895cf5-20d6-463e-b0b9-b5609ddbf98a",
+      "uuid_llegada": "a68edb20-f5dc-442d-be15-eb3670bf6736",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 293.365157,
+          "timestamp": "2026-12-13T10:19:56.854877",
+          "evento_crono_uuid": "e0ddd35f-6a24-4384-8aa0-59cd5762bcc0"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 265.763039,
+          "timestamp": "2026-12-13T10:24:22.617916",
+          "evento_crono_uuid": "f53d9179-4b5a-498b-8830-f5f5a248bec1"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 283.291747,
+          "timestamp": "2026-12-13T10:29:05.909663",
+          "evento_crono_uuid": "a68edb20-f5dc-442d-be15-eb3670bf6736"
+        }
+      ],
+      "puesto_general": 56,
+      "puesto_categoria": 7,
+      "diferencia_general_seg": 708.436528,
+      "diferencia_categoria_seg": 173.85663699999998,
+      "tiempos_vueltas": [
+        293.365157,
+        265.763039,
+        283.291747
+      ]
+    },
+    {
+      "participante_id": 394,
+      "rfid": "",
+      "dorsal": "4",
+      "nombre": "JENDERSON ANCCASI CUSI",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "CIBI KIDS",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:54:42.195291",
+      "tiempo_total_seg": 862.567953,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 225.437509,
+      "ultima_vuelta_timestamp": "2026-12-13T10:54:42.195291",
+      "uuid_salida": "441f3938-b44a-439b-879d-5752336838c3",
+      "uuid_llegada": "4501f6ca-6d1c-42ac-b93d-0e6e8c026646",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 222.787144,
+          "timestamp": "2026-12-13T10:44:02.414482",
+          "evento_crono_uuid": "3b6b25e2-af9c-419e-889b-edb8dc756926"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 203.079162,
+          "timestamp": "2026-12-13T10:47:25.493644",
+          "evento_crono_uuid": "d9c20f27-fa5f-42a8-bebf-22820de9cd87"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 211.264138,
+          "timestamp": "2026-12-13T10:50:56.757782",
+          "evento_crono_uuid": "162db261-9e3c-44c8-b06e-61de6d232a52"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 225.437509,
+          "timestamp": "2026-12-13T10:54:42.195291",
+          "evento_crono_uuid": "4501f6ca-6d1c-42ac-b93d-0e6e8c026646"
+        }
+      ],
+      "puesto_general": 57,
+      "puesto_categoria": 3,
+      "diferencia_general_seg": 728.584538,
+      "diferencia_categoria_seg": 34.36673499999995,
+      "tiempos_vueltas": [
+        222.787144,
+        203.079162,
+        211.264138,
+        225.437509
+      ]
+    },
+    {
+      "participante_id": 455,
+      "rfid": "",
+      "dorsal": "65",
+      "nombre": "MARCO JOSUE USCA CUELLAR",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:54:44.145448",
+      "tiempo_total_seg": 864.51811,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 209.181495,
+      "ultima_vuelta_timestamp": "2026-12-13T10:54:44.145448",
+      "uuid_salida": "4c0119ee-77e0-431c-a722-302883c3f2bf",
+      "uuid_llegada": "cc20b2fa-0d1c-458d-b353-eee149c2d8cd",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 230.904956,
+          "timestamp": "2026-12-13T10:44:10.532294",
+          "evento_crono_uuid": "d59d7cd3-722a-411c-95b7-cd7e7bda4f62"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 206.853864,
+          "timestamp": "2026-12-13T10:47:37.386158",
+          "evento_crono_uuid": "3d87c213-2305-4b6e-a9a3-05e94ca2d669"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 217.577795,
+          "timestamp": "2026-12-13T10:51:14.963953",
+          "evento_crono_uuid": "16cf21da-4e3c-4504-b219-404f7f6539c1"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 209.181495,
+          "timestamp": "2026-12-13T10:54:44.145448",
+          "evento_crono_uuid": "cc20b2fa-0d1c-458d-b353-eee149c2d8cd"
+        }
+      ],
+      "puesto_general": 58,
+      "puesto_categoria": 4,
+      "diferencia_general_seg": 730.5346949999999,
+      "diferencia_categoria_seg": 36.31689199999994,
+      "tiempos_vueltas": [
+        230.904956,
+        206.853864,
+        217.577795,
+        209.181495
+      ]
+    },
+    {
+      "participante_id": 472,
+      "rfid": "",
+      "dorsal": "82",
+      "nombre": "FABIAN BENJAMIN COASACA ARENAS",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "FOUR G RACING",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:54:47.752209",
+      "tiempo_total_seg": 868.124871,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 209.792629,
+      "ultima_vuelta_timestamp": "2026-12-13T10:54:47.752209",
+      "uuid_salida": "87d03cff-8610-4367-afaa-64927c46389d",
+      "uuid_llegada": "dccc9aca-d367-4e7c-ad4a-41d16830894e",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 236.471335,
+          "timestamp": "2026-12-13T10:44:16.098673",
+          "evento_crono_uuid": "99a05cff-258b-4842-8ae4-7bcb34cefd6c"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 210.966722,
+          "timestamp": "2026-12-13T10:47:47.065395",
+          "evento_crono_uuid": "d55bc88a-2a86-4b89-b2c8-88def39e586b"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 210.894185,
+          "timestamp": "2026-12-13T10:51:17.959580",
+          "evento_crono_uuid": "1b85e781-1069-49cf-970b-5c44d6e9f9ba"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 209.792629,
+          "timestamp": "2026-12-13T10:54:47.752209",
+          "evento_crono_uuid": "dccc9aca-d367-4e7c-ad4a-41d16830894e"
+        }
+      ],
+      "puesto_general": 59,
+      "puesto_categoria": 5,
+      "diferencia_general_seg": 734.141456,
+      "diferencia_categoria_seg": 39.923652999999945,
+      "tiempos_vueltas": [
+        236.471335,
+        210.966722,
+        210.894185,
+        209.792629
+      ]
+    },
+    {
+      "participante_id": 429,
+      "rfid": "",
+      "dorsal": "39",
+      "nombre": "LIAN SAID GIL UMILDE",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:29:34.314825",
+      "tiempo_total_seg": 870.8251049999999,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 274.116544,
+      "ultima_vuelta_timestamp": "2026-12-13T10:29:34.314825",
+      "uuid_salida": "969279d0-b602-44b7-a061-eafcd9a01b59",
+      "uuid_llegada": "065a469e-47e3-4909-9e00-90190c128e90",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 273.971136,
+          "timestamp": "2026-12-13T10:19:37.460856",
+          "evento_crono_uuid": "529c9537-7c0d-4003-989b-207369547843"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 322.737425,
+          "timestamp": "2026-12-13T10:25:00.198281",
+          "evento_crono_uuid": "e177cffc-0f7b-4a80-9d07-615904eb2bdc"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 274.116544,
+          "timestamp": "2026-12-13T10:29:34.314825",
+          "evento_crono_uuid": "065a469e-47e3-4909-9e00-90190c128e90"
+        }
+      ],
+      "puesto_general": 60,
+      "puesto_categoria": 8,
+      "diferencia_general_seg": 736.8416899999999,
+      "diferencia_categoria_seg": 202.26179899999988,
+      "tiempos_vueltas": [
+        273.971136,
+        322.737425,
+        274.116544
+      ]
+    },
+    {
+      "participante_id": 422,
+      "rfid": "",
+      "dorsal": "32",
+      "nombre": "EDU ANGEL ALANOCCA MEJIA",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "TEAM CHASKI BIKE CANCHIS CUSCO",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:54:55.124715",
+      "tiempo_total_seg": 875.4973769999999,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 200.782108,
+      "ultima_vuelta_timestamp": "2026-12-13T10:54:55.124715",
+      "uuid_salida": "84ddeb0c-08ca-49c7-9248-0e48040e1ccc",
+      "uuid_llegada": "7978c708-0d17-4dcd-be91-8dac3e4571f3",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 272.59279,
+          "timestamp": "2026-12-13T10:44:52.220128",
+          "evento_crono_uuid": "0fcc1396-4d14-454e-8e4c-8198d523c3ec"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 211.210494,
+          "timestamp": "2026-12-13T10:48:23.430622",
+          "evento_crono_uuid": "f3112a9f-ca96-490f-918f-bb9b23983a34"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 190.911985,
+          "timestamp": "2026-12-13T10:51:34.342607",
+          "evento_crono_uuid": "b60a26ad-92cc-4947-9630-87544c72a36c"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 200.782108,
+          "timestamp": "2026-12-13T10:54:55.124715",
+          "evento_crono_uuid": "7978c708-0d17-4dcd-be91-8dac3e4571f3"
+        }
+      ],
+      "puesto_general": 61,
+      "puesto_categoria": 6,
+      "diferencia_general_seg": 741.5139619999999,
+      "diferencia_categoria_seg": 47.296158999999875,
+      "tiempos_vueltas": [
+        272.59279,
+        211.210494,
+        190.911985,
+        200.782108
+      ]
+    },
+    {
+      "participante_id": 463,
+      "rfid": "",
+      "dorsal": "73",
+      "nombre": "PEDRO PABLO QUISPE NOA",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:20:35.496156",
+      "tiempo_total_seg": 876.444579,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 215.354965,
+      "ultima_vuelta_timestamp": "2026-12-13T11:20:35.496156",
+      "uuid_salida": "c4b8e1e7-4dcc-4c5a-acc1-25ffcc4d83d7",
+      "uuid_llegada": "6b2cf6d8-edbe-4128-ad53-6d3cfd03f785",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 247.262475,
+          "timestamp": "2026-12-13T11:10:06.314052",
+          "evento_crono_uuid": "c0c1cab4-6ac1-4bce-b06d-7553d77977fb"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 182.692131,
+          "timestamp": "2026-12-13T11:13:09.006183",
+          "evento_crono_uuid": "065d70b9-1a02-4ad5-83d8-4e9dcd5d380c"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 21.99742,
+          "timestamp": "2026-12-13T11:13:31.003603",
+          "evento_crono_uuid": "e64ddbd2-9f95-4af9-8ade-c341dd692ece"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 209.137588,
+          "timestamp": "2026-12-13T11:17:00.141191",
+          "evento_crono_uuid": "f2bd574e-4d6b-4689-8514-5e2b0159dd45"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 215.354965,
+          "timestamp": "2026-12-13T11:20:35.496156",
+          "evento_crono_uuid": "6b2cf6d8-edbe-4128-ad53-6d3cfd03f785"
+        }
+      ],
+      "puesto_general": 62,
+      "puesto_categoria": 1,
+      "diferencia_general_seg": 742.4611639999999,
+      "diferencia_categoria_seg": 0.0,
+      "tiempos_vueltas": [
+        247.262475,
+        182.692131,
+        21.99742,
+        209.137588,
+        215.354965
+      ]
+    },
+    {
+      "participante_id": 502,
+      "rfid": "",
+      "dorsal": "112",
+      "nombre": "DARWIN BONIFACIO HUILLCA",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "BONNY BIKES",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:21:59.245700",
+      "tiempo_total_seg": 960.194123,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 192.092079,
+      "ultima_vuelta_timestamp": "2026-12-13T11:21:59.245700",
+      "uuid_salida": "a024d845-920b-4a3b-8f74-b80702522dbb",
+      "uuid_llegada": "af92fb36-f3cd-4727-99cd-46ec2d049655",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 207.976092,
+          "timestamp": "2026-12-13T11:09:27.027669",
+          "evento_crono_uuid": "e6088ec1-4c5b-4744-961c-4457ae745455"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 183.425616,
+          "timestamp": "2026-12-13T11:12:30.453285",
+          "evento_crono_uuid": "e6f5f5d4-561d-450e-a77b-b60706adccf5"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 191.199172,
+          "timestamp": "2026-12-13T11:15:41.652457",
+          "evento_crono_uuid": "0359ee62-64d9-4269-a2ce-06287c41834d"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 185.501164,
+          "timestamp": "2026-12-13T11:18:47.153621",
+          "evento_crono_uuid": "8c69e74d-3311-4dfe-9e67-eef79c843d8c"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 192.092079,
+          "timestamp": "2026-12-13T11:21:59.245700",
+          "evento_crono_uuid": "af92fb36-f3cd-4727-99cd-46ec2d049655"
+        }
+      ],
+      "puesto_general": 63,
+      "puesto_categoria": 2,
+      "diferencia_general_seg": 826.210708,
+      "diferencia_categoria_seg": 83.74954400000001,
+      "tiempos_vueltas": [
+        207.976092,
+        183.425616,
+        191.199172,
+        185.501164,
+        192.092079
+      ]
+    },
+    {
+      "participante_id": 444,
+      "rfid": "",
+      "dorsal": "54",
+      "nombre": "JHEANPOOL BONIFACIO SARCCA",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "BONNY BIKES",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:22:03.317691",
+      "tiempo_total_seg": 964.266114,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 194.615571,
+      "ultima_vuelta_timestamp": "2026-12-13T11:22:03.317691",
+      "uuid_salida": "95ef31cf-1d84-4618-837a-7916ccd06610",
+      "uuid_llegada": "14dbd21c-0a30-492b-8455-f5d38d347dba",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 216.692257,
+          "timestamp": "2026-12-13T11:09:35.743834",
+          "evento_crono_uuid": "6fc4ccac-57be-4e9e-8d8b-2043542fc56f"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 181.315339,
+          "timestamp": "2026-12-13T11:12:37.059173",
+          "evento_crono_uuid": "f9d70a9a-c915-4b0d-986d-2237b75c1c58"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 186.083545,
+          "timestamp": "2026-12-13T11:15:43.142718",
+          "evento_crono_uuid": "546bf0b8-fe25-487b-b7a6-01af9f54c583"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 185.559402,
+          "timestamp": "2026-12-13T11:18:48.702120",
+          "evento_crono_uuid": "1a17248d-49a3-4abf-9f9d-a36393fc07c4"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 194.615571,
+          "timestamp": "2026-12-13T11:22:03.317691",
+          "evento_crono_uuid": "14dbd21c-0a30-492b-8455-f5d38d347dba"
+        }
+      ],
+      "puesto_general": 64,
+      "puesto_categoria": 3,
+      "diferencia_general_seg": 830.282699,
+      "diferencia_categoria_seg": 87.82153500000004,
+      "tiempos_vueltas": [
+        216.692257,
+        181.315339,
+        186.083545,
+        185.559402,
+        194.615571
+      ]
+    },
+    {
+      "participante_id": 456,
+      "rfid": "",
+      "dorsal": "66",
+      "nombre": "GARETZ NAHUEL HUAMAN AMAU",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:56:31.885875",
+      "tiempo_total_seg": 972.2585369999999,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 237.811932,
+      "ultima_vuelta_timestamp": "2026-12-13T10:56:31.885875",
+      "uuid_salida": "b7ac2afb-f07c-4678-a782-b339b7748495",
+      "uuid_llegada": "84d8bbe4-82d8-47e5-a553-be15e8b97f12",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 254.634347,
+          "timestamp": "2026-12-13T10:44:34.261685",
+          "evento_crono_uuid": "000faa8d-7441-46fd-9204-09b085dd11bf"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 232.153576,
+          "timestamp": "2026-12-13T10:48:26.415261",
+          "evento_crono_uuid": "bb5001b5-28a0-43b3-93fb-c16b13e917cc"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 247.658682,
+          "timestamp": "2026-12-13T10:52:34.073943",
+          "evento_crono_uuid": "6a02d4c2-58fb-4658-afaa-fca1294cd65a"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 237.811932,
+          "timestamp": "2026-12-13T10:56:31.885875",
+          "evento_crono_uuid": "84d8bbe4-82d8-47e5-a553-be15e8b97f12"
+        }
+      ],
+      "puesto_general": 65,
+      "puesto_categoria": 7,
+      "diferencia_general_seg": 838.2751219999999,
+      "diferencia_categoria_seg": 144.0573189999999,
+      "tiempos_vueltas": [
+        254.634347,
+        232.153576,
+        247.658682,
+        237.811932
+      ]
+    },
+    {
+      "participante_id": 485,
+      "rfid": "",
+      "dorsal": "95",
+      "nombre": "LUIS RAUL CASTELO CABRERA",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "CIBI",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:56:33.778572",
+      "tiempo_total_seg": 974.151234,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 245.517782,
+      "ultima_vuelta_timestamp": "2026-12-13T10:56:33.778572",
+      "uuid_salida": "58f6a12e-b3e4-4efb-88be-de43c1762ece",
+      "uuid_llegada": "4a07ec1d-cefd-4ed9-a920-068cdb1abe0a",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 252.657017,
+          "timestamp": "2026-12-13T10:44:32.284355",
+          "evento_crono_uuid": "b7e19dbd-c142-451d-bdbd-d0121ecc13a8"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 230.576803,
+          "timestamp": "2026-12-13T10:48:22.861158",
+          "evento_crono_uuid": "518154c1-cbef-47bd-a768-00c57e54c59c"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 245.399632,
+          "timestamp": "2026-12-13T10:52:28.260790",
+          "evento_crono_uuid": "a9fdefc9-f572-4e50-942b-971fc4216105"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 245.517782,
+          "timestamp": "2026-12-13T10:56:33.778572",
+          "evento_crono_uuid": "4a07ec1d-cefd-4ed9-a920-068cdb1abe0a"
+        }
+      ],
+      "puesto_general": 66,
+      "puesto_categoria": 8,
+      "diferencia_general_seg": 840.167819,
+      "diferencia_categoria_seg": 145.950016,
+      "tiempos_vueltas": [
+        252.657017,
+        230.576803,
+        245.399632,
+        245.517782
+      ]
+    },
+    {
+      "participante_id": 484,
+      "rfid": "",
+      "dorsal": "94",
+      "nombre": "SERGIO SEBASTIAN TUESTA MENDOZA",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:56:38.522038",
+      "tiempo_total_seg": 978.8947,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 232.373654,
+      "ultima_vuelta_timestamp": "2026-12-13T10:56:38.522038",
+      "uuid_salida": "dd1e9c76-817b-4a8a-8d15-6d7ab45b3b99",
+      "uuid_llegada": "85e736d8-bc37-40d3-b222-ca6cc7e91a68",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 258.863673,
+          "timestamp": "2026-12-13T10:44:38.491011",
+          "evento_crono_uuid": "b207c940-8bdf-4f71-90d1-bdfe6f6f418c"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 235.606755,
+          "timestamp": "2026-12-13T10:48:34.097766",
+          "evento_crono_uuid": "8c9b2de7-2153-4e32-989b-179f8ee25a0e"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 252.050618,
+          "timestamp": "2026-12-13T10:52:46.148384",
+          "evento_crono_uuid": "5b4f655c-db9d-4e8a-b480-aec1cce175ce"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 232.373654,
+          "timestamp": "2026-12-13T10:56:38.522038",
+          "evento_crono_uuid": "85e736d8-bc37-40d3-b222-ca6cc7e91a68"
+        }
+      ],
+      "puesto_general": 67,
+      "puesto_categoria": 9,
+      "diferencia_general_seg": 844.9112849999999,
+      "diferencia_categoria_seg": 150.6934819999999,
+      "tiempos_vueltas": [
+        258.863673,
+        235.606755,
+        252.050618,
+        232.373654
+      ]
+    },
+    {
+      "participante_id": 488,
+      "rfid": "",
+      "dorsal": "98",
+      "nombre": "YESSICA ESTHER PEZO QUINONES",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": "2026-12-13T10:31:42.729675",
+      "tiempo_total_seg": 999.239955,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 336.992895,
+      "ultima_vuelta_timestamp": "2026-12-13T10:31:42.729675",
+      "uuid_salida": "6ae6d3e2-da23-4f30-b38a-a8d1c9343d86",
+      "uuid_llegada": "fb53a923-85cc-4101-a154-3fb5c243efbd",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 367.455587,
+          "timestamp": "2026-12-13T10:21:10.945307",
+          "evento_crono_uuid": "da4b0e4d-0cb2-4731-9f4e-692d3af96cbd"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 294.791473,
+          "timestamp": "2026-12-13T10:26:05.736780",
+          "evento_crono_uuid": "470a9774-c3b2-477f-968e-bafdf64405c7"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 336.992895,
+          "timestamp": "2026-12-13T10:31:42.729675",
+          "evento_crono_uuid": "fb53a923-85cc-4101-a154-3fb5c243efbd"
+        }
+      ],
+      "puesto_general": 68,
+      "puesto_categoria": 9,
+      "diferencia_general_seg": 865.25654,
+      "diferencia_categoria_seg": 330.676649,
+      "tiempos_vueltas": [
+        367.455587,
+        294.791473,
+        336.992895
+      ]
+    },
+    {
+      "participante_id": 405,
+      "rfid": "",
+      "dorsal": "15",
+      "nombre": "LUIS FABRICIO CHAMPI BANDA",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:22:42.536802",
+      "tiempo_total_seg": 1003.485225,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 206.426958,
+      "ultima_vuelta_timestamp": "2026-12-13T11:22:42.536802",
+      "uuid_salida": "1ca5585b-7f31-4818-a10d-b8a22a05a601",
+      "uuid_llegada": "e399829b-be53-4f34-87ae-c5850815c917",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 201.665975,
+          "timestamp": "2026-12-13T11:09:20.717552",
+          "evento_crono_uuid": "c554dbe5-4b12-4b23-8850-07a2e8128764"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 191.453577,
+          "timestamp": "2026-12-13T11:12:32.171129",
+          "evento_crono_uuid": "a83a98c6-d373-4120-96c1-17fdb316d118"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 196.607244,
+          "timestamp": "2026-12-13T11:15:48.778373",
+          "evento_crono_uuid": "1c88c55b-7e82-4fc3-aa5d-0d5bb76e6c6f"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 207.331471,
+          "timestamp": "2026-12-13T11:19:16.109844",
+          "evento_crono_uuid": "cb8ee0a6-230c-4a1c-8264-8dd8464b3588"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 206.426958,
+          "timestamp": "2026-12-13T11:22:42.536802",
+          "evento_crono_uuid": "e399829b-be53-4f34-87ae-c5850815c917"
+        }
+      ],
+      "puesto_general": 69,
+      "puesto_categoria": 4,
+      "diferencia_general_seg": 869.50181,
+      "diferencia_categoria_seg": 127.04064600000004,
+      "tiempos_vueltas": [
+        201.665975,
+        191.453577,
+        196.607244,
+        207.331471,
+        206.426958
+      ]
+    },
+    {
+      "participante_id": 409,
+      "rfid": "",
+      "dorsal": "19",
+      "nombre": "YAMPIER ARONI NAVIO",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "TEAM ABANCAY",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:48:24.761636",
+      "tiempo_total_seg": 1025.931186,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 172.910126,
+      "ultima_vuelta_timestamp": "2026-12-13T11:48:24.761636",
+      "uuid_salida": "ace64d71-f9ab-4730-9aa6-7f7453f2c528",
+      "uuid_llegada": "fb63b1e5-db78-4c80-872e-13ba44a6e36d",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 175.262276,
+          "timestamp": "2026-12-13T11:34:14.092726",
+          "evento_crono_uuid": "924ec09e-88d6-4221-90c8-2a87edc2126b"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 167.46984,
+          "timestamp": "2026-12-13T11:37:01.562566",
+          "evento_crono_uuid": "25bead0e-bf01-4eb0-9a49-5bebf6e671e1"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 170.831601,
+          "timestamp": "2026-12-13T11:39:52.394167",
+          "evento_crono_uuid": "a5b20900-0fde-4be4-9df3-eacb28455690"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 169.683958,
+          "timestamp": "2026-12-13T11:42:42.078125",
+          "evento_crono_uuid": "a650cb5a-ed14-4898-9bbd-51ffa1cf3b82"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 169.773385,
+          "timestamp": "2026-12-13T11:45:31.851510",
+          "evento_crono_uuid": "456245d1-8c36-4907-a6a6-45f95415aca0"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 172.910126,
+          "timestamp": "2026-12-13T11:48:24.761636",
+          "evento_crono_uuid": "fb63b1e5-db78-4c80-872e-13ba44a6e36d"
+        }
+      ],
+      "puesto_general": 70,
+      "puesto_categoria": 1,
+      "diferencia_general_seg": 891.947771,
+      "diferencia_categoria_seg": 0.0,
+      "tiempos_vueltas": [
+        175.262276,
+        167.46984,
+        170.831601,
+        169.683958,
+        169.773385,
+        172.910126
+      ]
+    },
+    {
+      "participante_id": 400,
+      "rfid": "",
+      "dorsal": "10",
+      "nombre": "DRAKE JOSHUA OLIVERA MEZA",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:23:13.216177",
+      "tiempo_total_seg": 1034.1646,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 209.03421,
+      "ultima_vuelta_timestamp": "2026-12-13T11:23:13.216177",
+      "uuid_salida": "dee0955a-db4e-4a0b-b2f4-17a931d00b47",
+      "uuid_llegada": "603a0f55-c70f-4d9c-a87f-068a0f670a8d",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 215.690446,
+          "timestamp": "2026-12-13T11:09:34.742023",
+          "evento_crono_uuid": "3d39ff50-2ff0-4828-9fef-9f5ddbd5c20a"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 205.578244,
+          "timestamp": "2026-12-13T11:13:00.320267",
+          "evento_crono_uuid": "2ecf919e-4ced-4845-b50a-ae87fcba1f68"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 201.868423,
+          "timestamp": "2026-12-13T11:16:22.188690",
+          "evento_crono_uuid": "85a1de2a-79b9-40bc-be4c-3963905a76af"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 201.993277,
+          "timestamp": "2026-12-13T11:19:44.181967",
+          "evento_crono_uuid": "bc3bccf9-d455-42cf-afbc-f078950b1c42"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 209.03421,
+          "timestamp": "2026-12-13T11:23:13.216177",
+          "evento_crono_uuid": "603a0f55-c70f-4d9c-a87f-068a0f670a8d"
+        }
+      ],
+      "puesto_general": 71,
+      "puesto_categoria": 5,
+      "diferencia_general_seg": 900.181185,
+      "diferencia_categoria_seg": 157.7200210000001,
+      "tiempos_vueltas": [
+        215.690446,
+        205.578244,
+        201.868423,
+        201.993277,
+        209.03421
+      ]
+    },
+    {
+      "participante_id": 468,
+      "rfid": "",
+      "dorsal": "78",
+      "nombre": "YHOSET ANTONY QUISPE CONDE",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:48:42.763220",
+      "tiempo_total_seg": 1043.93277,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 175.870604,
+      "ultima_vuelta_timestamp": "2026-12-13T11:48:42.763220",
+      "uuid_salida": "d143218c-c16e-4353-a0df-37869a2d7aeb",
+      "uuid_llegada": "dd1a7404-944e-4421-a67f-744316ef6617",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 185.950119,
+          "timestamp": "2026-12-13T11:34:24.780569",
+          "evento_crono_uuid": "2b6b7c7c-2e1f-4925-99c2-16099f057917"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 168.14343,
+          "timestamp": "2026-12-13T11:37:12.923999",
+          "evento_crono_uuid": "721aa74f-e60e-43b5-b2f6-6c2dd2270de7"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 172.712987,
+          "timestamp": "2026-12-13T11:40:05.636986",
+          "evento_crono_uuid": "e854d86d-a4bd-44c0-ae52-995ebcf3d636"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 167.403236,
+          "timestamp": "2026-12-13T11:42:53.040222",
+          "evento_crono_uuid": "ca2a2186-88d5-4c5b-be3c-3345e765f08c"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 173.852394,
+          "timestamp": "2026-12-13T11:45:46.892616",
+          "evento_crono_uuid": "0826d433-b94c-4dc5-b148-ae489080f766"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 175.870604,
+          "timestamp": "2026-12-13T11:48:42.763220",
+          "evento_crono_uuid": "dd1a7404-944e-4421-a67f-744316ef6617"
+        }
+      ],
+      "puesto_general": 72,
+      "puesto_categoria": 2,
+      "diferencia_general_seg": 909.9493549999999,
+      "diferencia_categoria_seg": 18.001583999999866,
+      "tiempos_vueltas": [
+        185.950119,
+        168.14343,
+        172.712987,
+        167.403236,
+        173.852394,
+        175.870604
+      ]
+    },
+    {
+      "participante_id": 482,
+      "rfid": "",
+      "dorsal": "92",
+      "nombre": "YHEFERSON HUILLCA CONDORI",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "BONNY BIKES",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:23:27.278979",
+      "tiempo_total_seg": 1048.227402,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 211.661563,
+      "ultima_vuelta_timestamp": "2026-12-13T11:23:27.278979",
+      "uuid_salida": "721ce428-be1b-4575-af9c-2dfffbf08e2d",
+      "uuid_llegada": "4899e677-00c3-41bd-82a5-331262ef5b94",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 227.641701,
+          "timestamp": "2026-12-13T11:09:46.693278",
+          "evento_crono_uuid": "2a754b07-4d4c-4a34-8f2f-d3c33d324990"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 198.566578,
+          "timestamp": "2026-12-13T11:13:05.259856",
+          "evento_crono_uuid": "64f8e859-f4ec-4af9-b82f-4cfb7643ec4a"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 200.608631,
+          "timestamp": "2026-12-13T11:16:25.868487",
+          "evento_crono_uuid": "633d11f8-f9c7-4a10-aa25-3e177117d88c"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 209.748929,
+          "timestamp": "2026-12-13T11:19:55.617416",
+          "evento_crono_uuid": "09865563-addd-4c1f-9bbe-cdb5005f005c"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 211.661563,
+          "timestamp": "2026-12-13T11:23:27.278979",
+          "evento_crono_uuid": "4899e677-00c3-41bd-82a5-331262ef5b94"
+        }
+      ],
+      "puesto_general": 73,
+      "puesto_categoria": 6,
+      "diferencia_general_seg": 914.243987,
+      "diferencia_categoria_seg": 171.782823,
+      "tiempos_vueltas": [
+        227.641701,
+        198.566578,
+        200.608631,
+        209.748929,
+        211.661563
+      ]
+    },
+    {
+      "participante_id": 462,
+      "rfid": "",
+      "dorsal": "72",
+      "nombre": "JUAN PABLO QUISPE NOA",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:23:29.608978",
+      "tiempo_total_seg": 1050.557401,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 207.905586,
+      "ultima_vuelta_timestamp": "2026-12-13T11:23:29.608978",
+      "uuid_salida": "a22c24e7-2aa5-4711-a386-f57e92ea1e0a",
+      "uuid_llegada": "89ca658d-477a-4b01-ab50-bc28e2da539d",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 225.935947,
+          "timestamp": "2026-12-13T11:09:44.987524",
+          "evento_crono_uuid": "9b2fa06f-1a61-4cdd-80bc-b6f86ffde3ea"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 203.273909,
+          "timestamp": "2026-12-13T11:13:08.261433",
+          "evento_crono_uuid": "be86e9fb-cf42-4e8e-92bb-d641c4b0fb69"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 200.016058,
+          "timestamp": "2026-12-13T11:16:28.277491",
+          "evento_crono_uuid": "4e8595b8-8df4-463e-b185-1c010a9c7929"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 213.425901,
+          "timestamp": "2026-12-13T11:20:01.703392",
+          "evento_crono_uuid": "7b1247d3-8676-423f-a297-831131c3c5fc"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 207.905586,
+          "timestamp": "2026-12-13T11:23:29.608978",
+          "evento_crono_uuid": "89ca658d-477a-4b01-ab50-bc28e2da539d"
+        }
+      ],
+      "puesto_general": 74,
+      "puesto_categoria": 7,
+      "diferencia_general_seg": 916.573986,
+      "diferencia_categoria_seg": 174.11282200000005,
+      "tiempos_vueltas": [
+        225.935947,
+        203.273909,
+        200.016058,
+        213.425901,
+        207.905586
+      ]
+    },
+    {
+      "participante_id": 393,
+      "rfid": "",
+      "dorsal": "3",
+      "nombre": "ANDERSON FREDERIK ANCCASI CUSI",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "CIBI KIDS",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:48:51.314807",
+      "tiempo_total_seg": 1052.484357,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 178.455508,
+      "ultima_vuelta_timestamp": "2026-12-13T11:48:51.314807",
+      "uuid_salida": "7c56effa-5f55-4170-bdf2-2d616e26e3a1",
+      "uuid_llegada": "0882303d-14eb-42e1-80dd-db541244d03d",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 184.80271,
+          "timestamp": "2026-12-13T11:34:23.633160",
+          "evento_crono_uuid": "285fca1f-2b08-4fb6-a698-c7ef629565ac"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 167.891585,
+          "timestamp": "2026-12-13T11:37:11.524745",
+          "evento_crono_uuid": "941d540e-0d2b-474a-ad1d-24070d2c7a4d"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 172.870734,
+          "timestamp": "2026-12-13T11:40:04.395479",
+          "evento_crono_uuid": "8e647415-e7fc-41fd-b630-c9b59e34333b"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 172.688732,
+          "timestamp": "2026-12-13T11:42:57.084211",
+          "evento_crono_uuid": "4b56c759-eaac-4c0d-b861-3ae644fc0ce7"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 175.775088,
+          "timestamp": "2026-12-13T11:45:52.859299",
+          "evento_crono_uuid": "714e0d55-893c-4cf8-a052-dc417ceff125"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 178.455508,
+          "timestamp": "2026-12-13T11:48:51.314807",
+          "evento_crono_uuid": "0882303d-14eb-42e1-80dd-db541244d03d"
+        }
+      ],
+      "puesto_general": 75,
+      "puesto_categoria": 3,
+      "diferencia_general_seg": 918.500942,
+      "diferencia_categoria_seg": 26.55317100000002,
+      "tiempos_vueltas": [
+        184.80271,
+        167.891585,
+        172.870734,
+        172.688732,
+        175.775088,
+        178.455508
+      ]
+    },
+    {
+      "participante_id": 406,
+      "rfid": "",
+      "dorsal": "16",
+      "nombre": "LIAM DAIRO GIL VELASQUE",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:57:56.043642",
+      "tiempo_total_seg": 1056.416304,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 267.738102,
+      "ultima_vuelta_timestamp": "2026-12-13T10:57:56.043642",
+      "uuid_salida": "fbb99fda-4c29-41c0-94e5-8b5da5f32536",
+      "uuid_llegada": "140e9051-3455-4da9-85b5-284f35515458",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 270.540855,
+          "timestamp": "2026-12-13T10:44:50.168193",
+          "evento_crono_uuid": "092da210-45d4-4987-b892-27b797b416f5"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 251.230536,
+          "timestamp": "2026-12-13T10:49:01.398729",
+          "evento_crono_uuid": "01d20c59-d8ae-455d-9a6a-656d3a25c4d4"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 266.906811,
+          "timestamp": "2026-12-13T10:53:28.305540",
+          "evento_crono_uuid": "a792d2a4-940f-41b9-a162-0783b1f8a075"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 267.738102,
+          "timestamp": "2026-12-13T10:57:56.043642",
+          "evento_crono_uuid": "140e9051-3455-4da9-85b5-284f35515458"
+        }
+      ],
+      "puesto_general": 76,
+      "puesto_categoria": 10,
+      "diferencia_general_seg": 922.432889,
+      "diferencia_categoria_seg": 228.21508600000004,
+      "tiempos_vueltas": [
+        270.540855,
+        251.230536,
+        266.906811,
+        267.738102
+      ]
+    },
+    {
+      "participante_id": 415,
+      "rfid": "",
+      "dorsal": "25",
+      "nombre": "JESUS MANUEL BAUTISTA PERALTA",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "PIKIS CLUB ABANCAY",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:24:23.096167",
+      "tiempo_total_seg": 1104.04459,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 217.545364,
+      "ultima_vuelta_timestamp": "2026-12-13T11:24:23.096167",
+      "uuid_salida": "3227cbd0-7d56-4071-ae9b-02f61f77cf49",
+      "uuid_llegada": "b17368e9-aa4f-4987-aabf-bc68c21e9851",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 221.633902,
+          "timestamp": "2026-12-13T11:09:40.685479",
+          "evento_crono_uuid": "00162dc5-3414-4d6f-9e6e-ca46544e7d54"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 224.616734,
+          "timestamp": "2026-12-13T11:13:25.302213",
+          "evento_crono_uuid": "798ee229-b192-485a-8331-5a6cf84d3b67"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 213.4352,
+          "timestamp": "2026-12-13T11:16:58.737413",
+          "evento_crono_uuid": "84a7f04f-7ffb-436f-9e74-24a04963c30c"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 226.81339,
+          "timestamp": "2026-12-13T11:20:45.550803",
+          "evento_crono_uuid": "8ff6d88f-7b50-4f5d-8017-bb3f83ec6396"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 217.545364,
+          "timestamp": "2026-12-13T11:24:23.096167",
+          "evento_crono_uuid": "b17368e9-aa4f-4987-aabf-bc68c21e9851"
+        }
+      ],
+      "puesto_general": 77,
+      "puesto_categoria": 8,
+      "diferencia_general_seg": 970.0611749999999,
+      "diferencia_categoria_seg": 227.600011,
+      "tiempos_vueltas": [
+        221.633902,
+        224.616734,
+        213.4352,
+        226.81339,
+        217.545364
+      ]
+    },
+    {
+      "participante_id": 501,
+      "rfid": "",
+      "dorsal": "111",
+      "nombre": "ADRIANO ANTUAN SARDON ORTIZ",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:49:51.166168",
+      "tiempo_total_seg": 1112.335718,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 180.805045,
+      "ultima_vuelta_timestamp": "2026-12-13T11:49:51.166168",
+      "uuid_salida": "ea2ba36d-cc97-4aca-a558-15d96931d373",
+      "uuid_llegada": "daf5db93-89d1-40c4-9c5c-4ce651130f2b",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 207.727338,
+          "timestamp": "2026-12-13T11:34:46.557788",
+          "evento_crono_uuid": "5bfda157-103d-41f2-9494-90499616191b"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 177.58715,
+          "timestamp": "2026-12-13T11:37:44.144938",
+          "evento_crono_uuid": "58700280-ebd3-422c-ac8f-f30c2e4c0490"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 179.266999,
+          "timestamp": "2026-12-13T11:40:43.411937",
+          "evento_crono_uuid": "8d488ac3-711c-4365-9205-13684a7f93e6"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 183.175547,
+          "timestamp": "2026-12-13T11:43:46.587484",
+          "evento_crono_uuid": "3710ec38-0633-44a9-b0ee-09dc013ed58d"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 183.773639,
+          "timestamp": "2026-12-13T11:46:50.361123",
+          "evento_crono_uuid": "eb76714d-f5f3-45bf-99d1-9ef7fd97749f"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 180.805045,
+          "timestamp": "2026-12-13T11:49:51.166168",
+          "evento_crono_uuid": "daf5db93-89d1-40c4-9c5c-4ce651130f2b"
+        }
+      ],
+      "puesto_general": 78,
+      "puesto_categoria": 4,
+      "diferencia_general_seg": 978.352303,
+      "diferencia_categoria_seg": 86.40453200000002,
+      "tiempos_vueltas": [
+        207.727338,
+        177.58715,
+        179.266999,
+        183.175547,
+        183.773639,
+        180.805045
+      ]
+    },
+    {
+      "participante_id": 459,
+      "rfid": "",
+      "dorsal": "69",
+      "nombre": "JEAMPOL JHOSHIMAR QUISPE QUISPE",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:24:31.993991",
+      "tiempo_total_seg": 1112.942414,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 223.976342,
+      "ultima_vuelta_timestamp": "2026-12-13T11:24:31.993991",
+      "uuid_salida": "7c144d00-5767-4f78-a2b4-dfd140ca8f1c",
+      "uuid_llegada": "f82fb444-06a7-4bd6-ae53-10c3eed10a0f",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 243.343828,
+          "timestamp": "2026-12-13T11:10:02.395405",
+          "evento_crono_uuid": "30638a1f-297f-4bf7-8fb2-be59b659bd2e"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 213.497047,
+          "timestamp": "2026-12-13T11:13:35.892452",
+          "evento_crono_uuid": "6f103cdd-c9b1-40dc-ae1c-e9f962af24ee"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 215.03706,
+          "timestamp": "2026-12-13T11:17:10.929512",
+          "evento_crono_uuid": "e3936b43-2708-4445-8d30-5f08709aed7e"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 217.088137,
+          "timestamp": "2026-12-13T11:20:48.017649",
+          "evento_crono_uuid": "5f817859-0355-4d69-aa24-c60cb61bdb11"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 223.976342,
+          "timestamp": "2026-12-13T11:24:31.993991",
+          "evento_crono_uuid": "f82fb444-06a7-4bd6-ae53-10c3eed10a0f"
+        }
+      ],
+      "puesto_general": 79,
+      "puesto_categoria": 9,
+      "diferencia_general_seg": 978.9589990000001,
+      "diferencia_categoria_seg": 236.49783500000012,
+      "tiempos_vueltas": [
+        243.343828,
+        213.497047,
+        215.03706,
+        217.088137,
+        223.976342
+      ]
+    },
+    {
+      "participante_id": 487,
+      "rfid": "",
+      "dorsal": "97",
+      "nombre": "FERNANDO SUME PACHECO",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "SGD FACTORY RACING",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": "2026-12-13T10:59:04.586053",
+      "tiempo_total_seg": 1124.958715,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 302.942291,
+      "ultima_vuelta_timestamp": "2026-12-13T10:59:04.586053",
+      "uuid_salida": "f4522443-5701-46a8-8874-7097fe53e940",
+      "uuid_llegada": "f84e0bd1-b91f-4ac0-8b0d-19c84f4f47b9",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 263.044532,
+          "timestamp": "2026-12-13T10:44:42.671870",
+          "evento_crono_uuid": "e2d03cb8-a2d4-4ceb-828c-f47c7e3d8058"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 272.601959,
+          "timestamp": "2026-12-13T10:49:15.273829",
+          "evento_crono_uuid": "a8c50550-315c-4535-a74c-1d38226fc7de"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 286.369933,
+          "timestamp": "2026-12-13T10:54:01.643762",
+          "evento_crono_uuid": "18e296d0-628b-4f8c-a9c1-a0e731731f8d"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 302.942291,
+          "timestamp": "2026-12-13T10:59:04.586053",
+          "evento_crono_uuid": "f84e0bd1-b91f-4ac0-8b0d-19c84f4f47b9"
+        }
+      ],
+      "puesto_general": 80,
+      "puesto_categoria": 11,
+      "diferencia_general_seg": 990.9753,
+      "diferencia_categoria_seg": 296.75749699999994,
+      "tiempos_vueltas": [
+        263.044532,
+        272.601959,
+        286.369933,
+        302.942291
+      ]
+    },
+    {
+      "participante_id": 416,
+      "rfid": "",
+      "dorsal": "26",
+      "nombre": "HANS ANDRE NAJAR SOTOMAYOR",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:25:25.958626",
+      "tiempo_total_seg": 1166.907049,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 227.510974,
+      "ultima_vuelta_timestamp": "2026-12-13T11:25:25.958626",
+      "uuid_salida": "59b9fa33-123d-4047-9263-ad90810c4d03",
+      "uuid_llegada": "92f788bb-3dc2-4ab3-84be-73cdf5ce68df",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 246.17425,
+          "timestamp": "2026-12-13T11:10:05.225827",
+          "evento_crono_uuid": "b5aca18b-52e1-4655-a41e-e12ad55f3578"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 226.333917,
+          "timestamp": "2026-12-13T11:13:51.559744",
+          "evento_crono_uuid": "445d1979-d18b-4cba-a00c-52283b041755"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 234.714287,
+          "timestamp": "2026-12-13T11:17:46.274031",
+          "evento_crono_uuid": "67ca544f-b79c-4977-932b-576b7653474e"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 232.173621,
+          "timestamp": "2026-12-13T11:21:38.447652",
+          "evento_crono_uuid": "eec4821e-d26e-4ebe-b928-13f1c6fceb19"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 227.510974,
+          "timestamp": "2026-12-13T11:25:25.958626",
+          "evento_crono_uuid": "92f788bb-3dc2-4ab3-84be-73cdf5ce68df"
+        }
+      ],
+      "puesto_general": 81,
+      "puesto_categoria": 10,
+      "diferencia_general_seg": 1032.923634,
+      "diferencia_categoria_seg": 290.46246999999994,
+      "tiempos_vueltas": [
+        246.17425,
+        226.333917,
+        234.714287,
+        232.173621,
+        227.510974
+      ]
+    },
+    {
+      "participante_id": 437,
+      "rfid": "",
+      "dorsal": "47",
+      "nombre": "SHANTALL KORI LOAYZA YABARRENA",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "CIBI KIDS",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:25:29.122078",
+      "tiempo_total_seg": 1170.0705010000001,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 229.189753,
+      "ultima_vuelta_timestamp": "2026-12-13T11:25:29.122078",
+      "uuid_salida": "acc596b1-a482-4b7b-b4fd-fd33bf1c4c15",
+      "uuid_llegada": "bfbdb284-a5ef-4ca3-a340-7045792345bd",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 256.237269,
+          "timestamp": "2026-12-13T11:10:15.288846",
+          "evento_crono_uuid": "32b317e8-7365-495d-ba08-6679c619edeb"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 224.507654,
+          "timestamp": "2026-12-13T11:13:59.796500",
+          "evento_crono_uuid": "521290cc-b832-4ab8-b767-44c0a63eb2de"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 231.565841,
+          "timestamp": "2026-12-13T11:17:51.362341",
+          "evento_crono_uuid": "a9ecc153-e0fb-4378-8d54-2c7d76ca05be"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 228.569984,
+          "timestamp": "2026-12-13T11:21:39.932325",
+          "evento_crono_uuid": "27208a50-79c2-4caa-b575-35065a33f9a4"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 229.189753,
+          "timestamp": "2026-12-13T11:25:29.122078",
+          "evento_crono_uuid": "bfbdb284-a5ef-4ca3-a340-7045792345bd"
+        }
+      ],
+      "puesto_general": 82,
+      "puesto_categoria": 11,
+      "diferencia_general_seg": 1036.0870860000002,
+      "diferencia_categoria_seg": 293.6259220000002,
+      "tiempos_vueltas": [
+        256.237269,
+        224.507654,
+        231.565841,
+        228.569984,
+        229.189753
+      ]
+    },
+    {
+      "participante_id": 474,
+      "rfid": "",
+      "dorsal": "84",
+      "nombre": "ALEXANDRA ROMERO VELEZ",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "CIBI",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:51:09.684396",
+      "tiempo_total_seg": 1190.853946,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 199.526913,
+      "ultima_vuelta_timestamp": "2026-12-13T11:51:09.684396",
+      "uuid_salida": "e975b341-65fe-4786-b338-be5a5ddec641",
+      "uuid_llegada": "100d90ee-a811-48c6-b5e7-57f11d8ef78f",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 211.456275,
+          "timestamp": "2026-12-13T11:34:50.286725",
+          "evento_crono_uuid": "ccc1125c-516a-482e-a80e-c3a9b871b397"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 192.971783,
+          "timestamp": "2026-12-13T11:38:03.258508",
+          "evento_crono_uuid": "eba183c9-87e3-41da-9cee-986a24a85e0d"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 190.671003,
+          "timestamp": "2026-12-13T11:41:13.929511",
+          "evento_crono_uuid": "061f241b-b26d-4a1d-a61c-d43db9e1fe34"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 195.146891,
+          "timestamp": "2026-12-13T11:44:29.076402",
+          "evento_crono_uuid": "f4ea0ead-8d97-400c-ae04-5a0854f31ce0"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 201.081081,
+          "timestamp": "2026-12-13T11:47:50.157483",
+          "evento_crono_uuid": "c64069a3-9e41-4ca5-9e44-2d2580d2ca92"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 199.526913,
+          "timestamp": "2026-12-13T11:51:09.684396",
+          "evento_crono_uuid": "100d90ee-a811-48c6-b5e7-57f11d8ef78f"
+        }
+      ],
+      "puesto_general": 83,
+      "puesto_categoria": 5,
+      "diferencia_general_seg": 1056.870531,
+      "diferencia_categoria_seg": 164.92275999999993,
+      "tiempos_vueltas": [
+        211.456275,
+        192.971783,
+        190.671003,
+        195.146891,
+        201.081081,
+        199.526913
+      ]
+    },
+    {
+      "participante_id": 469,
+      "rfid": "",
+      "dorsal": "79",
+      "nombre": "YOSIMAR QUISPE AUCAYSE",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:51:36.076195",
+      "tiempo_total_seg": 1217.245745,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 206.591302,
+      "ultima_vuelta_timestamp": "2026-12-13T11:51:36.076195",
+      "uuid_salida": "198268ed-d9e8-4ddf-a718-8a7e842f45a8",
+      "uuid_llegada": "6df967f4-b5b9-4e7e-8390-5e58170ccc7d",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 222.933453,
+          "timestamp": "2026-12-13T11:35:01.763903",
+          "evento_crono_uuid": "4af0496a-47ed-41ff-8f7a-3a75f7a02456"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 184.668517,
+          "timestamp": "2026-12-13T11:38:06.432420",
+          "evento_crono_uuid": "3e6e4e0b-20f1-44c5-b2e0-af7ed100bf2f"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 193.901757,
+          "timestamp": "2026-12-13T11:41:20.334177",
+          "evento_crono_uuid": "5157ffc9-1b10-45ab-bd4a-fdf74f50af68"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 203.705536,
+          "timestamp": "2026-12-13T11:44:44.039713",
+          "evento_crono_uuid": "0c9fb54e-6fcc-4011-a89d-4444b1079f13"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 205.44518,
+          "timestamp": "2026-12-13T11:48:09.484893",
+          "evento_crono_uuid": "7796b5ab-df14-4757-8b00-18a531768a86"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 206.591302,
+          "timestamp": "2026-12-13T11:51:36.076195",
+          "evento_crono_uuid": "6df967f4-b5b9-4e7e-8390-5e58170ccc7d"
+        }
+      ],
+      "puesto_general": 84,
+      "puesto_categoria": 6,
+      "diferencia_general_seg": 1083.26233,
+      "diferencia_categoria_seg": 191.31455899999992,
+      "tiempos_vueltas": [
+        222.933453,
+        184.668517,
+        193.901757,
+        203.705536,
+        205.44518,
+        206.591302
+      ]
+    },
+    {
+      "participante_id": 457,
+      "rfid": "",
+      "dorsal": "67",
+      "nombre": "JUAN DAVID QUISPE DIAZ",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": "2026-12-13T11:26:29.685920",
+      "tiempo_total_seg": 1230.634343,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 5,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 251.579565,
+      "ultima_vuelta_timestamp": "2026-12-13T11:26:29.685920",
+      "uuid_salida": "cccc21ed-ee97-4170-ac92-5ade434f3d06",
+      "uuid_llegada": "c56a08ab-0ab8-40e5-943f-ee8ccf915148",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 259.875133,
+          "timestamp": "2026-12-13T11:10:18.926710",
+          "evento_crono_uuid": "98c33d05-50d4-4ece-b8bb-6afe2e8d51d5"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 228.839692,
+          "timestamp": "2026-12-13T11:14:07.766402",
+          "evento_crono_uuid": "34801584-efaa-4f44-b487-96fb7d4d43b7"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 243.988372,
+          "timestamp": "2026-12-13T11:18:11.754774",
+          "evento_crono_uuid": "23744117-aeaa-437d-a44e-d5eb3760d423"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 246.351581,
+          "timestamp": "2026-12-13T11:22:18.106355",
+          "evento_crono_uuid": "08c1e58a-9adc-4f28-a66d-2400e0655a03"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 251.579565,
+          "timestamp": "2026-12-13T11:26:29.685920",
+          "evento_crono_uuid": "c56a08ab-0ab8-40e5-943f-ee8ccf915148"
+        }
+      ],
+      "puesto_general": 85,
+      "puesto_categoria": 12,
+      "diferencia_general_seg": 1096.650928,
+      "diferencia_categoria_seg": 354.18976399999997,
+      "tiempos_vueltas": [
+        259.875133,
+        228.839692,
+        243.988372,
+        246.351581,
+        251.579565
+      ]
+    },
+    {
+      "participante_id": 477,
+      "rfid": "",
+      "dorsal": "87",
+      "nombre": "ULIANOV LENIN APU FARFAN CHAMORRO",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:52:00.390341",
+      "tiempo_total_seg": 1241.5598909999999,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 209.161506,
+      "ultima_vuelta_timestamp": "2026-12-13T11:52:00.390341",
+      "uuid_salida": "66f08202-ad92-463a-ae22-5144e736fac1",
+      "uuid_llegada": "2b79b963-1488-4d31-b053-749028007cc0",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 225.229644,
+          "timestamp": "2026-12-13T11:35:04.060094",
+          "evento_crono_uuid": "aed24ccd-a8a5-4954-8fdc-24452d097557"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 184.535112,
+          "timestamp": "2026-12-13T11:38:08.595206",
+          "evento_crono_uuid": "dca67991-c876-40f2-80d1-7705c3259a2e"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 213.840409,
+          "timestamp": "2026-12-13T11:41:42.435615",
+          "evento_crono_uuid": "f4a5b6a6-11ac-41a6-91b3-c0ac8b83ae66"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 206.69465,
+          "timestamp": "2026-12-13T11:45:09.130265",
+          "evento_crono_uuid": "1c84d62a-54b4-48ee-9aaf-359a1da02418"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 202.09857,
+          "timestamp": "2026-12-13T11:48:31.228835",
+          "evento_crono_uuid": "4ff686f1-cc3c-420c-83f7-e221152388f6"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 209.161506,
+          "timestamp": "2026-12-13T11:52:00.390341",
+          "evento_crono_uuid": "2b79b963-1488-4d31-b053-749028007cc0"
+        }
+      ],
+      "puesto_general": 86,
+      "puesto_categoria": 7,
+      "diferencia_general_seg": 1107.576476,
+      "diferencia_categoria_seg": 215.62870499999985,
+      "tiempos_vueltas": [
+        225.229644,
+        184.535112,
+        213.840409,
+        206.69465,
+        202.09857,
+        209.161506
+      ]
+    },
+    {
+      "participante_id": 465,
+      "rfid": "",
+      "dorsal": "75",
+      "nombre": "CRISTIAN QUISPE QUISPE",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:52:36.680052",
+      "tiempo_total_seg": 1277.849602,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 237.884053,
+      "ultima_vuelta_timestamp": "2026-12-13T11:52:36.680052",
+      "uuid_salida": "eb24e1fc-a351-43ef-9298-7f343bc00c00",
+      "uuid_llegada": "d5708284-3a4a-4a4d-8713-f820d36811d9",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 221.690668,
+          "timestamp": "2026-12-13T11:35:00.521118",
+          "evento_crono_uuid": "c5f82003-0e51-4ade-90ec-8a8e05ec1da3"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 203.615399,
+          "timestamp": "2026-12-13T11:38:24.136517",
+          "evento_crono_uuid": "cc3502d7-c47a-41b4-8204-aaab232da3ec"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 206.306381,
+          "timestamp": "2026-12-13T11:41:50.442898",
+          "evento_crono_uuid": "b0be7366-a875-4aba-9505-10dbe5014687"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 200.071843,
+          "timestamp": "2026-12-13T11:45:10.514741",
+          "evento_crono_uuid": "54f2bf1f-a8b5-415e-87bb-703470f627e1"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 208.281258,
+          "timestamp": "2026-12-13T11:48:38.795999",
+          "evento_crono_uuid": "cae07fdb-2831-4daf-b2ac-db694126c609"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 237.884053,
+          "timestamp": "2026-12-13T11:52:36.680052",
+          "evento_crono_uuid": "d5708284-3a4a-4a4d-8713-f820d36811d9"
+        }
+      ],
+      "puesto_general": 87,
+      "puesto_categoria": 8,
+      "diferencia_general_seg": 1143.866187,
+      "diferencia_categoria_seg": 251.91841599999998,
+      "tiempos_vueltas": [
+        221.690668,
+        203.615399,
+        206.306381,
+        200.071843,
+        208.281258,
+        237.884053
+      ]
+    },
+    {
+      "participante_id": 423,
+      "rfid": "",
+      "dorsal": "33",
+      "nombre": "YAZURI YAMELET TTITO CAMANI",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "TEAM CHASKI BIKE CANCHIS",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:53:03.328234",
+      "tiempo_total_seg": 1304.497784,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 226.26539,
+      "ultima_vuelta_timestamp": "2026-12-13T11:53:03.328234",
+      "uuid_salida": "45a24a9e-b394-44cd-9d11-913a12a5b28f",
+      "uuid_llegada": "029ca09b-f30c-4beb-9f30-5e9d8880e560",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 232.595217,
+          "timestamp": "2026-12-13T11:35:11.425667",
+          "evento_crono_uuid": "a5adc26f-1d98-44cc-bc6a-3325e196e640"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 209.776291,
+          "timestamp": "2026-12-13T11:38:41.201958",
+          "evento_crono_uuid": "bde81a92-1720-4132-8b73-589c19d1e9fe"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 206.709767,
+          "timestamp": "2026-12-13T11:42:07.911725",
+          "evento_crono_uuid": "4c9ad3cd-9ef0-4da5-83ec-cc4b9e0c7f36"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 215.47217,
+          "timestamp": "2026-12-13T11:45:43.383895",
+          "evento_crono_uuid": "7d0d6215-d173-4d9d-969d-d4b6fdb39010"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 213.678949,
+          "timestamp": "2026-12-13T11:49:17.062844",
+          "evento_crono_uuid": "bc4f78ca-f5b7-4a00-99d4-63332310f6d5"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 226.26539,
+          "timestamp": "2026-12-13T11:53:03.328234",
+          "evento_crono_uuid": "029ca09b-f30c-4beb-9f30-5e9d8880e560"
+        }
+      ],
+      "puesto_general": 88,
+      "puesto_categoria": 9,
+      "diferencia_general_seg": 1170.514369,
+      "diferencia_categoria_seg": 278.5665979999999,
+      "tiempos_vueltas": [
+        232.595217,
+        209.776291,
+        206.709767,
+        215.47217,
+        213.678949,
+        226.26539
+      ]
+    },
+    {
+      "participante_id": 479,
+      "rfid": "",
+      "dorsal": "89",
+      "nombre": "OSKAR MATEO MOLINA GUZMAN",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "SIN CLUB",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": "2026-12-13T11:53:53.129493",
+      "tiempo_total_seg": 1354.299043,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 212.371259,
+      "ultima_vuelta_timestamp": "2026-12-13T11:53:53.129493",
+      "uuid_salida": "629b32b6-1a2a-4ff3-8017-90bea834b5c4",
+      "uuid_llegada": "24dca7ca-ebdf-4ac6-aafa-449628d9144c",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 275.59279,
+          "timestamp": "2026-12-13T11:35:54.423240",
+          "evento_crono_uuid": "6b91dfce-400e-425c-a102-8829ad1816e3"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 212.889586,
+          "timestamp": "2026-12-13T11:39:27.312826",
+          "evento_crono_uuid": "df2c0237-2ff8-4082-87ad-3f59c1a05b9f"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 212.235005,
+          "timestamp": "2026-12-13T11:42:59.547831",
+          "evento_crono_uuid": "a7474df9-971a-4015-8c56-c440169eb7a7"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 222.450595,
+          "timestamp": "2026-12-13T11:46:41.998426",
+          "evento_crono_uuid": "8dcbc583-8239-4a38-b84e-1b6829ad4cc6"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 218.759808,
+          "timestamp": "2026-12-13T11:50:20.758234",
+          "evento_crono_uuid": "6d45b845-fb87-4489-9596-fe775ea0679f"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 212.371259,
+          "timestamp": "2026-12-13T11:53:53.129493",
+          "evento_crono_uuid": "24dca7ca-ebdf-4ac6-aafa-449628d9144c"
+        }
+      ],
+      "puesto_general": 89,
+      "puesto_categoria": 10,
+      "diferencia_general_seg": 1220.315628,
+      "diferencia_categoria_seg": 328.36785699999996,
+      "tiempos_vueltas": [
+        275.59279,
+        212.889586,
+        212.235005,
+        222.450595,
+        218.759808,
+        212.371259
+      ]
+    },
+    {
+      "participante_id": 421,
+      "rfid": "",
+      "dorsal": "31",
+      "nombre": "JEAMPOL JOSE HUAMAN VARGAS",
+      "categoria": "2011 - 2012 CADETES",
+      "club": "ANTA COMPONE",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:56:34.090175",
+      "llegada": "2026-12-13T12:26:21.195696",
+      "tiempo_total_seg": 1787.105521,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 7,
+      "vueltas_completadas": 7,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 169.828158,
+      "ultima_vuelta_timestamp": "2026-12-13T12:26:21.195696",
+      "uuid_salida": "852cbf43-889e-4d94-af43-17159f72e474",
+      "uuid_llegada": "31302a73-9e2c-4c3b-8e1c-983c55830740",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 858.901378,
+          "timestamp": "2026-12-13T12:10:52.991553",
+          "evento_crono_uuid": "a5c8bf07-a0d6-4c02-9580-5218ef736023"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 85.751604,
+          "timestamp": "2026-12-13T12:12:18.743157",
+          "evento_crono_uuid": "9a512a47-a30a-49ee-8141-cbb51827e1a7"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 164.049499,
+          "timestamp": "2026-12-13T12:15:02.792656",
+          "evento_crono_uuid": "7a6b60c8-4198-44a4-a9e9-8ff4934fc5ef"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 169.897758,
+          "timestamp": "2026-12-13T12:17:52.690414",
+          "evento_crono_uuid": "74511418-0d28-4ec5-98ac-deabe8b0f82c"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 165.952825,
+          "timestamp": "2026-12-13T12:20:38.643239",
+          "evento_crono_uuid": "0b65fcc6-879c-4015-8bac-e43a5f24838f"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 172.724299,
+          "timestamp": "2026-12-13T12:23:31.367538",
+          "evento_crono_uuid": "813be03e-a7ac-410b-aa71-2619805ac157"
+        },
+        {
+          "vuelta": 7,
+          "tiempo_seg": 169.828158,
+          "timestamp": "2026-12-13T12:26:21.195696",
+          "evento_crono_uuid": "31302a73-9e2c-4c3b-8e1c-983c55830740"
+        }
+      ],
+      "puesto_general": 90,
+      "puesto_categoria": 1,
+      "diferencia_general_seg": 1653.122106,
+      "diferencia_categoria_seg": 0.0,
+      "tiempos_vueltas": [
+        858.901378,
+        85.751604,
+        164.049499,
+        169.897758,
+        165.952825,
+        172.724299,
+        169.828158
+      ]
+    },
+    {
+      "participante_id": 391,
+      "rfid": "",
+      "dorsal": "1",
+      "nombre": "LEONIDES ECKHARD KROESEL CHAHUARA",
+      "categoria": "2011 - 2012 CADETES",
+      "club": "ECO BIKE CHAHUARA",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:56:34.090175",
+      "llegada": "2026-12-13T12:27:15.679837",
+      "tiempo_total_seg": 1841.5896619999999,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 7,
+      "vueltas_completadas": 7,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 178.158855,
+      "ultima_vuelta_timestamp": "2026-12-13T12:27:15.679837",
+      "uuid_salida": "a7ee1a1e-a9fb-438f-9d23-60dfd8607ad4",
+      "uuid_llegada": "30e65eb3-0daa-441b-bf77-23b070d51073",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 791.687339,
+          "timestamp": "2026-12-13T12:09:45.777514",
+          "evento_crono_uuid": "6541844b-75c7-4a78-8166-929ac73a0fde"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 167.517644,
+          "timestamp": "2026-12-13T12:12:33.295158",
+          "evento_crono_uuid": "255b28e3-fd74-41a2-bb26-b751c4a9b80b"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 173.621094,
+          "timestamp": "2026-12-13T12:15:26.916252",
+          "evento_crono_uuid": "e73a8aa6-6915-4467-91b6-88876197ab9b"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 176.597611,
+          "timestamp": "2026-12-13T12:18:23.513863",
+          "evento_crono_uuid": "a5493cac-34e4-43bf-930b-cdbf1eb282f5"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 179.541027,
+          "timestamp": "2026-12-13T12:21:23.054890",
+          "evento_crono_uuid": "501e22bd-76f8-407f-b1b8-6989bf0f6d11"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 174.466092,
+          "timestamp": "2026-12-13T12:24:17.520982",
+          "evento_crono_uuid": "8881938b-fa00-45d5-a95a-73b313f1566b"
+        },
+        {
+          "vuelta": 7,
+          "tiempo_seg": 178.158855,
+          "timestamp": "2026-12-13T12:27:15.679837",
+          "evento_crono_uuid": "30e65eb3-0daa-441b-bf77-23b070d51073"
+        }
+      ],
+      "puesto_general": 91,
+      "puesto_categoria": 2,
+      "diferencia_general_seg": 1707.606247,
+      "diferencia_categoria_seg": 54.48414099999991,
+      "tiempos_vueltas": [
+        791.687339,
+        167.517644,
+        173.621094,
+        176.597611,
+        179.541027,
+        174.466092,
+        178.158855
+      ]
+    },
+    {
+      "participante_id": 442,
+      "rfid": "",
+      "dorsal": "52",
+      "nombre": "KALETH YOSHIRO HUILLCA CONDORI",
+      "categoria": "2011 - 2012 CADETES",
+      "club": "BONNY BIKES",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:56:34.090175",
+      "llegada": "2026-12-13T12:28:09.722919",
+      "tiempo_total_seg": 1895.632744,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 7,
+      "vueltas_completadas": 7,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 183.902756,
+      "ultima_vuelta_timestamp": "2026-12-13T12:28:09.722919",
+      "uuid_salida": "7318b651-be12-4801-b60c-e2a0d38e16a4",
+      "uuid_llegada": "04aae014-5bfe-408b-b5f9-28d4fdae3b33",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 788.18358,
+          "timestamp": "2026-12-13T12:09:42.273755",
+          "evento_crono_uuid": "178a9f0b-ca5e-41d8-87c9-271827bd5742"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 184.66951,
+          "timestamp": "2026-12-13T12:12:46.943265",
+          "evento_crono_uuid": "433909ee-d05b-4afc-ae45-648c98d8bb33"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 180.358467,
+          "timestamp": "2026-12-13T12:15:47.301732",
+          "evento_crono_uuid": "b5210a08-70b2-4dc2-9581-2570a3a94379"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 183.837984,
+          "timestamp": "2026-12-13T12:18:51.139716",
+          "evento_crono_uuid": "e58752eb-cbe1-4276-9769-1e9055522d1b"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 188.144694,
+          "timestamp": "2026-12-13T12:21:59.284410",
+          "evento_crono_uuid": "301d813b-eb2d-4c70-b14c-5a6463501b92"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 186.535753,
+          "timestamp": "2026-12-13T12:25:05.820163",
+          "evento_crono_uuid": "0d30e79d-532e-41bd-bf54-fa5598654858"
+        },
+        {
+          "vuelta": 7,
+          "tiempo_seg": 183.902756,
+          "timestamp": "2026-12-13T12:28:09.722919",
+          "evento_crono_uuid": "04aae014-5bfe-408b-b5f9-28d4fdae3b33"
+        }
+      ],
+      "puesto_general": 92,
+      "puesto_categoria": 3,
+      "diferencia_general_seg": 1761.649329,
+      "diferencia_categoria_seg": 108.52722300000005,
+      "tiempos_vueltas": [
+        788.18358,
+        184.66951,
+        180.358467,
+        183.837984,
+        188.144694,
+        186.535753,
+        183.902756
+      ]
+    },
+    {
+      "participante_id": 475,
+      "rfid": "",
+      "dorsal": "85",
+      "nombre": "ESAU AMAT AGUILAR SANTOS",
+      "categoria": "2011 - 2012 CADETES",
+      "club": "MACHU TRAVEL PERU",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T11:56:34.090175",
+      "llegada": "2026-12-13T12:28:37.116730",
+      "tiempo_total_seg": 1923.026555,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 7,
+      "vueltas_completadas": 7,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 183.527008,
+      "ultima_vuelta_timestamp": "2026-12-13T12:28:37.116730",
+      "uuid_salida": "5c8f3e61-e8f2-4b7f-9544-073a84a241f5",
+      "uuid_llegada": "ac8c52ca-c5ea-4acf-a1ee-4a07990f5d3a",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 797.858919,
+          "timestamp": "2026-12-13T12:09:51.949094",
+          "evento_crono_uuid": "7d34f91f-c94f-4ca9-8878-c0bae380ead0"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 184.333505,
+          "timestamp": "2026-12-13T12:12:56.282599",
+          "evento_crono_uuid": "4dd0a0b8-fa41-4d07-b3f8-0c816b87718c"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 193.195218,
+          "timestamp": "2026-12-13T12:16:09.477817",
+          "evento_crono_uuid": "5d8cf2d3-0438-49be-9d34-2884039cf594"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 189.958155,
+          "timestamp": "2026-12-13T12:19:19.435972",
+          "evento_crono_uuid": "c19ee6de-777c-4c8d-b883-59f03a9225d1"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 189.409457,
+          "timestamp": "2026-12-13T12:22:28.845429",
+          "evento_crono_uuid": "fa1b0263-a8a7-4f74-a37f-11e6e3f20480"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 184.744293,
+          "timestamp": "2026-12-13T12:25:33.589722",
+          "evento_crono_uuid": "73ab4680-6f40-4aa5-8983-7acaeb15fddf"
+        },
+        {
+          "vuelta": 7,
+          "tiempo_seg": 183.527008,
+          "timestamp": "2026-12-13T12:28:37.116730",
+          "evento_crono_uuid": "ac8c52ca-c5ea-4acf-a1ee-4a07990f5d3a"
+        }
+      ],
+      "puesto_general": 93,
+      "puesto_categoria": 4,
+      "diferencia_general_seg": 1789.04314,
+      "diferencia_categoria_seg": 135.92103399999996,
+      "tiempos_vueltas": [
+        797.858919,
+        184.333505,
+        193.195218,
+        189.958155,
+        189.409457,
+        184.744293,
+        183.527008
+      ]
+    },
+    {
+      "participante_id": 466,
+      "rfid": "",
+      "dorsal": "76",
+      "nombre": "OLIVER SEBASTIAN QUISPE NOA",
+      "categoria": "2011 - 2012 CADETES",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T11:56:34.090175",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 7,
+      "vueltas_completadas": 6,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 185.723181,
+      "ultima_vuelta_timestamp": "2026-12-13T12:25:36.052187",
+      "uuid_salida": "c207e9eb-b09d-4c5c-ac79-d65e44684f8d",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 806.339752,
+          "timestamp": "2026-12-13T12:10:00.429927",
+          "evento_crono_uuid": "b45ccaec-5e14-4066-b352-ad56d02ad310"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 189.117159,
+          "timestamp": "2026-12-13T12:13:09.547086",
+          "evento_crono_uuid": "8d14734f-779c-4a75-8be2-e652166b5349"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 191.089887,
+          "timestamp": "2026-12-13T12:16:20.636973",
+          "evento_crono_uuid": "828a6cfa-c129-4215-8638-38449eafacef"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 183.821652,
+          "timestamp": "2026-12-13T12:19:24.458625",
+          "evento_crono_uuid": "5824d79a-a8d6-4a67-b093-b545cfa61847"
+        },
+        {
+          "vuelta": 5,
+          "tiempo_seg": 185.870381,
+          "timestamp": "2026-12-13T12:22:30.329006",
+          "evento_crono_uuid": "c108bcd0-7289-4fb2-b643-ca03adf294ce"
+        },
+        {
+          "vuelta": 6,
+          "tiempo_seg": 185.723181,
+          "timestamp": "2026-12-13T12:25:36.052187",
+          "evento_crono_uuid": "0372d0e0-0b16-458f-9963-00fa9816b1c8"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        806.339752,
+        189.117159,
+        191.089887,
+        183.821652,
+        185.870381,
+        185.723181
+      ]
+    },
+    {
+      "participante_id": 483,
+      "rfid": "",
+      "dorsal": "93",
+      "nombre": "ANGIE ROMINA PEZO QUINONES",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 4,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 309.655859,
+      "ultima_vuelta_timestamp": "2026-12-13T11:25:48.409093",
+      "uuid_salida": "7a7c53a3-4429-4af6-959d-f5bc10ee937c",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 305.71996,
+          "timestamp": "2026-12-13T11:11:04.771537",
+          "evento_crono_uuid": "33368803-4f7c-4510-b237-8dd507397855"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 290.622465,
+          "timestamp": "2026-12-13T11:15:55.394002",
+          "evento_crono_uuid": "062ee6ea-ec97-4d63-a07b-1761928c1fb0"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 283.359232,
+          "timestamp": "2026-12-13T11:20:38.753234",
+          "evento_crono_uuid": "90df97c5-89e9-466f-af3d-1ccf058c13a1"
+        },
+        {
+          "vuelta": 4,
+          "tiempo_seg": 309.655859,
+          "timestamp": "2026-12-13T11:25:48.409093",
+          "evento_crono_uuid": "15aabc29-0b86-4ad5-a42b-ce96a80edcfb"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        305.71996,
+        290.622465,
+        283.359232,
+        309.655859
+      ]
+    },
+    {
+      "participante_id": 432,
+      "rfid": "",
+      "dorsal": "42",
+      "nombre": "YATZY SAMANTHA MORALES TTITO",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 274.637677,
+      "ultima_vuelta_timestamp": "2026-12-13T10:54:59.464857",
+      "uuid_salida": "54cde34f-ce21-483b-8ed8-7fba21720b5b",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 326.690392,
+          "timestamp": "2026-12-13T10:45:46.317730",
+          "evento_crono_uuid": "d6e621af-adc1-42f6-a477-7937c3e9ab7e"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 278.50945,
+          "timestamp": "2026-12-13T10:50:24.827180",
+          "evento_crono_uuid": "c782212f-ccc1-4876-a09b-51e8f5846983"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 274.637677,
+          "timestamp": "2026-12-13T10:54:59.464857",
+          "evento_crono_uuid": "fb25f47a-c220-4e13-b24c-9888a7461803"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        326.690392,
+        278.50945,
+        274.637677
+      ]
+    },
+    {
+      "participante_id": 435,
+      "rfid": "",
+      "dorsal": "45",
+      "nombre": "ABRAHAM MATHEO HUANANI MIRANDA",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 326.702089,
+      "ultima_vuelta_timestamp": "2026-12-13T10:56:14.925804",
+      "uuid_salida": "3825baf2-5a4c-4818-bcd6-89b8b58f2c93",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 320.998676,
+          "timestamp": "2026-12-13T10:45:40.626014",
+          "evento_crono_uuid": "430c0740-b012-4489-b8ab-c93772ee55e3"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 307.597701,
+          "timestamp": "2026-12-13T10:50:48.223715",
+          "evento_crono_uuid": "e3d5a343-a770-44b1-b235-fba5fb532548"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 326.702089,
+          "timestamp": "2026-12-13T10:56:14.925804",
+          "evento_crono_uuid": "25944a26-c121-4a38-a65c-8220455f0591"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        320.998676,
+        307.597701,
+        326.702089
+      ]
+    },
+    {
+      "participante_id": 450,
+      "rfid": "",
+      "dorsal": "60",
+      "nombre": "MARCO ANTONIO ERGUETA BARRIOS",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "BYKE TYSON PERU",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 3,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 295.721711,
+      "ultima_vuelta_timestamp": "2026-12-13T10:55:18.584547",
+      "uuid_salida": "8f567aff-ddc7-430e-9e75-dacb81fa6158",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 318.875837,
+          "timestamp": "2026-12-13T10:45:38.503175",
+          "evento_crono_uuid": "cbe441ef-3440-475b-a81f-6ffa1ec3538a"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 284.359661,
+          "timestamp": "2026-12-13T10:50:22.862836",
+          "evento_crono_uuid": "c8b0822a-9e80-4c0d-af53-f923034f0f9b"
+        },
+        {
+          "vuelta": 3,
+          "tiempo_seg": 295.721711,
+          "timestamp": "2026-12-13T10:55:18.584547",
+          "evento_crono_uuid": "d1fa907c-58ca-498c-ac83-fe1a277012c0"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        318.875837,
+        284.359661,
+        295.721711
+      ]
+    },
+    {
+      "participante_id": 504,
+      "rfid": "",
+      "dorsal": "114",
+      "nombre": "RAFAELA YABAR YEPEZ",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "PURIQ",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 510.10844,
+      "ultima_vuelta_timestamp": "2026-12-13T10:31:12.617127",
+      "uuid_salida": "78e4e3ee-613a-4f5f-b258-5c7f7c59f114",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 459.018967,
+          "timestamp": "2026-12-13T10:22:42.508687",
+          "evento_crono_uuid": "9b9f6738-f9a6-48fa-8d91-5eddc1bc454a"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 510.10844,
+          "timestamp": "2026-12-13T10:31:12.617127",
+          "evento_crono_uuid": "c7b247c0-8834-46ec-a72b-efdca00d6416"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        459.018967,
+        510.10844
+      ]
+    },
+    {
+      "participante_id": 505,
+      "rfid": "",
+      "dorsal": "115",
+      "nombre": "VALENTINA GARCIA GUTIERREZ",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "PERU RACING",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 373.174289,
+      "ultima_vuelta_timestamp": "2026-12-13T10:27:27.400748",
+      "uuid_salida": "578269e3-5db9-4c84-92a8-101c6be31bd2",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 370.736739,
+          "timestamp": "2026-12-13T10:21:14.226459",
+          "evento_crono_uuid": "fe42c2d9-0202-40a3-baae-cf9300498728"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 373.174289,
+          "timestamp": "2026-12-13T10:27:27.400748",
+          "evento_crono_uuid": "f6935bf4-7151-4d29-b1f0-43f7e4952ca2"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        370.736739,
+        373.174289
+      ]
+    },
+    {
+      "participante_id": 451,
+      "rfid": "",
+      "dorsal": "61",
+      "nombre": "SHANTAL AMALIA ERGUETA BARRIOS",
+      "categoria": "2017 - 2018 PROMESAS",
+      "club": "BIKE TYSON PERU",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:40:19.627338",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 4,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 2,
+      "ultima_vuelta_seg": 573.60988,
+      "ultima_vuelta_timestamp": "2026-12-13T10:58:55.163826",
+      "uuid_salida": "73610449-024f-4f7f-acac-1e91f1ad6c3b",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 541.926608,
+          "timestamp": "2026-12-13T10:49:21.553946",
+          "evento_crono_uuid": "05053ab2-801d-4979-ae6c-14c605fa5273"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 573.60988,
+          "timestamp": "2026-12-13T10:58:55.163826",
+          "evento_crono_uuid": "b43d8515-d3d9-4d70-b55e-172f95d07b1b"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        541.926608,
+        573.60988
+      ]
+    },
+    {
+      "participante_id": 486,
+      "rfid": "",
+      "dorsal": "96",
+      "nombre": "MICAELA VALENTINA NINAJA CARRASCO",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 444.891695,
+      "ultima_vuelta_timestamp": "2026-12-13T10:31:17.032586",
+      "uuid_salida": "b524638e-6c66-43d4-b461-a549c754188e",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 528.651171,
+          "timestamp": "2026-12-13T10:23:52.140891",
+          "evento_crono_uuid": "ff336f5e-a9f9-4eae-9234-2416d75a99f8"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 444.891695,
+          "timestamp": "2026-12-13T10:31:17.032586",
+          "evento_crono_uuid": "ec84a5ae-9870-4fe2-a3f9-b9276d2dd7fd"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        528.651171,
+        444.891695
+      ]
+    },
+    {
+      "participante_id": 492,
+      "rfid": "",
+      "dorsal": "102",
+      "nombre": "SALVADOR MATHIAS MAMANI GONGORA",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 4908.50415,
+      "ultima_vuelta_timestamp": "2026-12-13T11:15:42.014579",
+      "uuid_salida": "ed458bbd-8838-40f7-bc5f-fd9e866dbb76",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 4908.50415,
+          "timestamp": "2026-12-13T11:15:42.014579",
+          "evento_crono_uuid": "8ce5b305-2ea1-4df2-9ba4-49398fd58435"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        4908.50415
+      ]
+    },
+    {
+      "participante_id": 494,
+      "rfid": "",
+      "dorsal": "104",
+      "nombre": "ENZO AMENADIEL HUANCA QUISPE",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 265.205712,
+      "ultima_vuelta_timestamp": "2026-12-13T09:58:18.716141",
+      "uuid_salida": "d18ba7fc-0630-480d-98a1-88f17a6a1796",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 265.205712,
+          "timestamp": "2026-12-13T09:58:18.716141",
+          "evento_crono_uuid": "da08b47e-dc9d-435c-9833-3775c9fa0745"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        265.205712
+      ]
+    },
+    {
+      "participante_id": 425,
+      "rfid": "",
+      "dorsal": "35",
+      "nombre": "LUCAS MISAEL PERALES CARHUARUPAY",
+      "categoria": "2021 - 2022 CON PEDALES",
+      "club": "CIBI",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:05:31.616985",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 181.217753,
+      "ultima_vuelta_timestamp": "2026-12-13T10:08:32.834738",
+      "uuid_salida": "2ea1f3e3-c78d-41f9-bfa8-649affb62e8a",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 181.217753,
+          "timestamp": "2026-12-13T10:08:32.834738",
+          "evento_crono_uuid": "7a712370-e2c7-449c-8926-23186859ab6a"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        181.217753
+      ]
+    },
+    {
+      "participante_id": 467,
+      "rfid": "",
+      "dorsal": "77",
+      "nombre": "BRANDO DAVID DOMINGUEZ LARA",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "DNF",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 212.180312,
+      "ultima_vuelta_timestamp": "2026-12-13T09:57:25.690741",
+      "uuid_salida": "158231e9-ff6d-4fbf-b396-357d201d8113",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 212.180312,
+          "timestamp": "2026-12-13T09:57:25.690741",
+          "evento_crono_uuid": "01489dba-27e3-4efe-920f-4a7d3413eb11"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        212.180312
+      ]
+    },
+    {
+      "participante_id": 399,
+      "rfid": "",
+      "dorsal": "9",
+      "nombre": "MATTHEW SAMIR LOAIZA PACHECO",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "RAYO",
+      "estado": "DNF",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 1,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": 117.185716,
+      "ultima_vuelta_timestamp": "2026-12-13T09:55:50.696145",
+      "uuid_salida": "694af19f-43c7-4698-b568-61c06e5f66f7",
+      "uuid_llegada": null,
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 117.185716,
+          "timestamp": "2026-12-13T09:55:50.696145",
+          "evento_crono_uuid": "d49dd9bd-c35a-4dd5-a4f5-5f18719814aa"
+        }
+      ],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": [
+        117.185716
+      ]
+    },
+    {
+      "participante_id": 498,
+      "rfid": "",
+      "dorsal": "108",
+      "nombre": "MATTHEW EITHAM FARFAN FERNANDEZ",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 0,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": null,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": "7272587a-ff81-40c9-ba46-5bed6540a66b",
+      "uuid_llegada": null,
+      "vueltas": [],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": []
+    },
+    {
+      "participante_id": 426,
+      "rfid": "",
+      "dorsal": "36",
+      "nombre": "YHEREMI SEBASTIAN QUISPE MAMANI",
+      "categoria": "2019 - 2020 INICIAL",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T10:15:03.489720",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 3,
+      "vueltas_completadas": 0,
+      "vueltas_restantes": 3,
+      "ultima_vuelta_seg": null,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": "c7bc39c1-0d70-4eff-9beb-a2681ba21f2f",
+      "uuid_llegada": null,
+      "vueltas": [],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": []
+    },
+    {
+      "participante_id": 439,
+      "rfid": "",
+      "dorsal": "49",
+      "nombre": "JOSE EMANUEL PAREJA LIMACHI",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 0,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": null,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": "2d360327-a24c-4d67-b137-f4b15d4cfcd4",
+      "uuid_llegada": null,
+      "vueltas": [],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": []
+    },
+    {
+      "participante_id": 443,
+      "rfid": "",
+      "dorsal": "53",
+      "nombre": "THADEO BENJAMIN PERALES CARHUARUPAY",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "BONNY BIKES",
+      "estado": "DNF",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 0,
+      "vueltas_restantes": 5,
+      "ultima_vuelta_seg": null,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": "443b576f-bffb-44d6-b80c-df16fb3c778c",
+      "uuid_llegada": null,
+      "vueltas": [],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": []
+    },
+    {
+      "participante_id": 449,
+      "rfid": "",
+      "dorsal": "59",
+      "nombre": "ADRIEL ENRIQUE ROSAS VALLENAS",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 0,
+      "vueltas_restantes": 2,
+      "ultima_vuelta_seg": null,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": "b7850c72-bd85-411b-bfcf-de6129fc8d74",
+      "uuid_llegada": null,
+      "vueltas": [],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": []
+    },
+    {
+      "participante_id": 458,
+      "rfid": "",
+      "dorsal": "68",
+      "nombre": "JARED QUISPE DIAZ",
+      "categoria": "2023 - 2024 SIN PEDALES",
+      "club": "LOS BRAVOS DE CRUZPATA",
+      "estado": "DNF",
+      "salida": "2026-12-13T09:42:31.760271",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 1,
+      "vueltas_completadas": 0,
+      "vueltas_restantes": 1,
+      "ultima_vuelta_seg": null,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": "bc2bc20e-b70f-426f-ad1c-ef219d152ee7",
+      "uuid_llegada": null,
+      "vueltas": [],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": []
+    },
+    {
+      "participante_id": 480,
+      "rfid": "",
+      "dorsal": "90",
+      "nombre": "THIAGO LEONARDO CUELLAR BELTRAN",
+      "categoria": "2013 - 2014 INFANTIL",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T11:31:18.830450",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 6,
+      "vueltas_completadas": 0,
+      "vueltas_restantes": 6,
+      "ultima_vuelta_seg": null,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": "6593a3e9-261b-444f-ae65-4a326359ee55",
+      "uuid_llegada": null,
+      "vueltas": [],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": []
+    },
+    {
+      "participante_id": 481,
+      "rfid": "",
+      "dorsal": "91",
+      "nombre": "JOSHUA MISAEL PEREZ QUISPE",
+      "categoria": "2015 - 2016 ALEVIN",
+      "club": "SIN CLUB",
+      "estado": "DNF",
+      "salida": "2026-12-13T11:05:59.051577",
+      "llegada": null,
+      "tiempo_total_seg": null,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 0,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 5,
+      "vueltas_completadas": 0,
+      "vueltas_restantes": 5,
+      "ultima_vuelta_seg": null,
+      "ultima_vuelta_timestamp": null,
+      "uuid_salida": "3373aed2-ce8e-4396-8990-860ec4ae9e6d",
+      "uuid_llegada": null,
+      "vueltas": [],
+      "puesto_general": null,
+      "puesto_categoria": null,
+      "diferencia_general_seg": null,
+      "diferencia_categoria_seg": null,
+      "tiempos_vueltas": []
     }
   ],
   "destino_publicacion": "resultados_evento",
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-13T14:46:56.152705+00:00"
+  "auto_persistido_en": "2026-12-15T23:01:43.665304+00:00"
 }
