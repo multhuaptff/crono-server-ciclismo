@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado_en": "2026-12-16T00:01:53.100527+00:00",
+  "actualizado_en": "2026-12-16T00:01:55.547626+00:00",
   "eventos": {
     "estampida-2029": {
       "event_code": "PE7UK",
@@ -176,11 +176,11 @@
       "slug": "competencia-ni-os-13-dic",
       "etapa_id": 13,
       "etapa": 13,
-      "modalidad": "xco",
-      "estado": "en_vivo",
+      "modalidad": "XCO",
+      "estado": "LIVE",
       "server_url": "https://condiment-hefty-celery.ngrok-free.dev",
       "creado_en": "2026-12-13T14:32:24.764767+00:00",
-      "actualizado_en": "2026-12-16T00:01:52.693163+00:00"
+      "actualizado_en": "2026-12-16T00:01:55.157421+00:00"
     },
     "categoria-12-y-13": {
       "event_code": "4GNYZ",
