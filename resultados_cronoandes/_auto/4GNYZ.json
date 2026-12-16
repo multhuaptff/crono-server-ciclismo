@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-15T23:48:56.004833+00:00",
-  "server_time": "2026-12-15T23:48:57.010278+00:00",
+  "actualizado_en": "2026-12-16T00:02:02.331654+00:00",
+  "server_time": "2026-12-16T00:02:03.341079+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -1061,5 +1061,5 @@
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-15T23:48:56.004819+00:00"
+  "auto_persistido_en": "2026-12-16T00:02:02.331641+00:00"
 }
