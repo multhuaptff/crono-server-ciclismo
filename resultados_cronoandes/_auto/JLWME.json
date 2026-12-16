@@ -7,8 +7,8 @@
   "resultado_scope": "evento_individual",
   "etapas_totales": 1,
   "estado_evento": "en_vivo",
-  "actualizado_en": "2026-12-15T23:03:31.764794+00:00",
-  "server_time": "2026-12-15T23:03:32.655808+00:00",
+  "actualizado_en": "2026-12-16T00:01:55.409912+00:00",
+  "server_time": "2026-12-16T00:01:56.393539+00:00",
   "vueltas_por_categoria": {},
   "resultados": [
     {
@@ -4997,6 +4997,52 @@
       ]
     },
     {
+      "participante_id": 399,
+      "rfid": "",
+      "dorsal": "9",
+      "nombre": "MATTHEW SAMIR LOAIZA PACHECO",
+      "categoria": "2021 - 2022 SIN PEDALES",
+      "club": "RAYO",
+      "estado": "Finalizado",
+      "salida": "2026-12-13T09:53:53.510429",
+      "llegada": "2026-12-15T09:58:16.255000",
+      "tiempo_total_seg": 173062.74457100002,
+      "tiempo_acumulado_seg": null,
+      "etapas_totales": 1,
+      "etapas_completadas": 1,
+      "etapas_resultado": [],
+      "evento_acumulado": false,
+      "vueltas_totales": 2,
+      "vueltas_completadas": 2,
+      "vueltas_restantes": 0,
+      "ultima_vuelta_seg": 172945.558855,
+      "ultima_vuelta_timestamp": "2026-12-15T09:58:16.255000",
+      "uuid_salida": "694af19f-43c7-4698-b568-61c06e5f66f7",
+      "uuid_llegada": "0565aba2-8dbe-4eb8-ba15-8ef45477a951",
+      "vueltas": [
+        {
+          "vuelta": 1,
+          "tiempo_seg": 117.185716,
+          "timestamp": "2026-12-13T09:55:50.696145",
+          "evento_crono_uuid": "d49dd9bd-c35a-4dd5-a4f5-5f18719814aa"
+        },
+        {
+          "vuelta": 2,
+          "tiempo_seg": 172945.558855,
+          "timestamp": "2026-12-15T09:58:16.255000",
+          "evento_crono_uuid": "0565aba2-8dbe-4eb8-ba15-8ef45477a951"
+        }
+      ],
+      "puesto_general": 94,
+      "puesto_categoria": 20,
+      "diferencia_general_seg": 172928.76115600002,
+      "diferencia_categoria_seg": 172883.43359400003,
+      "tiempos_vueltas": [
+        117.185716,
+        172945.558855
+      ]
+    },
+    {
       "participante_id": 466,
       "rfid": "",
       "dorsal": "76",
@@ -5630,45 +5676,6 @@
       ]
     },
     {
-      "participante_id": 399,
-      "rfid": "",
-      "dorsal": "9",
-      "nombre": "MATTHEW SAMIR LOAIZA PACHECO",
-      "categoria": "2021 - 2022 SIN PEDALES",
-      "club": "RAYO",
-      "estado": "DNF",
-      "salida": "2026-12-13T09:53:53.510429",
-      "llegada": null,
-      "tiempo_total_seg": null,
-      "tiempo_acumulado_seg": null,
-      "etapas_totales": 1,
-      "etapas_completadas": 0,
-      "etapas_resultado": [],
-      "evento_acumulado": false,
-      "vueltas_totales": 2,
-      "vueltas_completadas": 1,
-      "vueltas_restantes": 1,
-      "ultima_vuelta_seg": 117.185716,
-      "ultima_vuelta_timestamp": "2026-12-13T09:55:50.696145",
-      "uuid_salida": "694af19f-43c7-4698-b568-61c06e5f66f7",
-      "uuid_llegada": null,
-      "vueltas": [
-        {
-          "vuelta": 1,
-          "tiempo_seg": 117.185716,
-          "timestamp": "2026-12-13T09:55:50.696145",
-          "evento_crono_uuid": "d49dd9bd-c35a-4dd5-a4f5-5f18719814aa"
-        }
-      ],
-      "puesto_general": null,
-      "puesto_categoria": null,
-      "diferencia_general_seg": null,
-      "diferencia_categoria_seg": null,
-      "tiempos_vueltas": [
-        117.185716
-      ]
-    },
-    {
       "participante_id": 498,
       "rfid": "",
       "dorsal": "108",
@@ -5913,5 +5920,5 @@
   "multi_stage": false,
   "publicacion_activa": false,
   "tipo_publicacion": "automatico",
-  "auto_persistido_en": "2026-12-15T23:03:31.764781+00:00"
+  "auto_persistido_en": "2026-12-16T00:01:55.409900+00:00"
 }
